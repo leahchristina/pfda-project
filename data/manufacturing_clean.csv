@@ -1,0 +1,1461 @@
+Date,Machine,Planned_Hours,Target_Output,Actual_Output,Downtime_Minutes,Units_Rejected,Downtime_Reason
+2025-01-01,Leonardo,24,5100,5344.0,16,94,Equipment Fault
+2025-01-01,Raphael,24,4896,4317.0,140,78,Material Shortage
+2025-01-01,Donatello,24,5304,4995.0,129,82,Equipment Fault
+2025-01-01,Michelangelo,24,4998,5176.0,142,86,Changeover
+2025-01-02,Leonardo,24,5100,5366.0,16,85,Maintenance
+2025-01-02,Raphael,24,4896,5233.0,100,62,Equipment Fault
+2025-01-02,Donatello,24,5304,5101.0,137,75,Material Shortage
+2025-01-02,Michelangelo,24,4998,5509.0,35,86,Material Shortage
+2025-01-03,Leonardo,24,5100,5967.0,13,85,Changeover
+2025-01-03,Raphael,24,4896,4784.0,84,83,Equipment Fault
+2025-01-03,Donatello,24,5304,5135.0,17,88,Material Shortage
+2025-01-03,Michelangelo,24,4998,5370.0,56,79,Quality Issue
+2025-01-04,Leonardo,24,5100,5124.0,150,84,Maintenance
+2025-01-04,Raphael,24,4896,4790.0,36,79,Quality Issue
+2025-01-04,Donatello,24,5304,5073.0,91,70,Changeover
+2025-01-04,Michelangelo,24,4998,5384.0,102,68,Material Shortage
+2025-01-05,Leonardo,24,5100,5147.0,109,77,Quality Issue
+2025-01-05,Raphael,24,4896,4944.0,5,80,Quality Issue
+2025-01-05,Donatello,24,5304,4939.0,154,74,Maintenance
+2025-01-05,Michelangelo,24,4998,5159.0,50,76,Quality Issue
+2025-01-06,Leonardo,24,5100,5275.0,139,76,Equipment Fault
+2025-01-06,Raphael,24,4896,4937.0,130,81,Equipment Fault
+2025-01-06,Donatello,24,5304,4598.0,123,69,Equipment Fault
+2025-01-06,Michelangelo,24,4998,4836.0,114,66,Maintenance
+2025-01-07,Leonardo,24,5100,5717.0,47,94,Quality Issue
+2025-01-07,Raphael,24,4896,4964.5,140,69,Changeover
+2025-01-07,Donatello,24,5304,4788.0,146,84,Changeover
+2025-01-07,Michelangelo,24,4998,4992.0,104,77,Equipment Fault
+2025-01-08,Leonardo,24,5100,5534.0,25,79,Material Shortage
+2025-01-08,Raphael,24,4896,4967.0,105,83,Maintenance
+2025-01-08,Donatello,24,5304,5406.0,119,71,Material Shortage
+2025-01-08,Michelangelo,24,4998,5176.0,26,68,Maintenance
+2025-01-09,Leonardo,24,5100,5206.0,110,97,Maintenance
+2025-01-09,Raphael,24,4896,4986.0,106,69,Quality Issue
+2025-01-09,Donatello,24,5304,5134.0,121,68,Material Shortage
+2025-01-09,Michelangelo,24,4998,5259.0,88,80,Material Shortage
+2025-01-10,Leonardo,24,5100,5059.0,153,71,Equipment Fault
+2025-01-10,Raphael,24,4896,4589.0,79,75,Changeover
+2025-01-10,Donatello,24,5304,4768.0,111,65,Material Shortage
+2025-01-10,Michelangelo,24,4998,5415.0,165,76,Maintenance
+2025-01-11,Leonardo,24,5000,5208.0,114,72,Changeover
+2025-01-11,Raphael,24,4896,5222.0,52,73,Equipment Fault
+2025-01-11,Donatello,24,5304,4865.0,175,55,Material Shortage
+2025-01-11,Michelangelo,24,4998,5156.0,179,86,Quality Issue
+2025-01-12,Leonardo,24,5100,5221.0,133,101,Material Shortage
+2025-01-12,Raphael,24,4896,5199.0,135,90,Equipment Fault
+2025-01-12,Donatello,24,5304,5340.0,135,57,Maintenance
+2025-01-12,Michelangelo,24,4998,5163.0,32,89,Equipment Fault
+2025-01-13,Leonardo,24,5100,5385.0,169,73,Material Shortage
+2025-01-13,Raphael,24,4896,4749.0,2,59,Maintenance
+2025-01-13,Donatello,24,5304,5135.0,138,76,Equipment Fault
+2025-01-13,Michelangelo,24,4998,5000.0,105,77,Changeover
+2025-01-14,Leonardo,24,5100,5693.0,92,79,Equipment Fault
+2025-01-14,Raphael,24,4896,4807.0,119,63,Maintenance
+2025-01-14,Donatello,24,5304,4934.0,152,72,Quality Issue
+2025-01-14,Michelangelo,24,4998,5966.0,19,91,Equipment Fault
+2025-01-15,Leonardo,24,5100,5402.0,153,80,Maintenance
+2025-01-15,Raphael,24,4896,5007.0,3,89,Maintenance
+2025-01-15,Donatello,24,5304,5061.0,52,84,Material Shortage
+2025-01-15,Michelangelo,24,4998,4906.0,74,75,Maintenance
+2025-01-16,Leonardo,24,5100,5451.0,86,92,Quality Issue
+2025-01-16,Raphael,24,4896,4845.0,107,78,Equipment Fault
+2025-01-16,Donatello,24,5304,5117.0,82,75,Quality Issue
+2025-01-16,Michelangelo,24,4998,5299.0,20,86,Material Shortage
+2025-01-17,Leonardo,24,5100,4995.0,178,87,Equipment Fault
+2025-01-17,Raphael,24,4896,4940.0,91,73,Equipment Fault
+2025-01-17,Donatello,24,5304,4654.0,171,72,Equipment Fault
+2025-01-17,Michelangelo,24,4998,4948.0,75,86,Maintenance
+2025-01-18,Leonardo,24,5100,4939.0,73,81,Maintenance
+2025-01-18,Raphael,24,4896,4626.0,167,77,Changeover
+2025-01-18,Donatello,24,5304,5093.0,124,73,Maintenance
+2025-01-18,Michelangelo,24,4998,5169.0,115,78,Changeover
+2025-01-19,Leonardo,24,5100,5252.0,91,79,Maintenance
+2025-01-19,Raphael,24,4896,4972.0,66,89,Maintenance
+2025-01-19,Donatello,24,5304,5193.0,154,75,Maintenance
+2025-01-19,Michelangelo,24,4998,4887.0,87,68,Maintenance
+2025-01-20,Leonardo,24,5100,5722.0,115,73,Quality Issue
+2025-01-20,Raphael,24,4896,5219.0,17,94,Maintenance
+2025-01-20,Donatello,24,5304,5379.0,73,78,Maintenance
+2025-01-20,Michelangelo,24,4998,4945.0,107,68,Quality Issue
+2025-01-21,Leonardo,24,5100,5780.0,23,92,Changeover
+2025-01-21,Raphael,24,4896,4942.0,102,76,Equipment Fault
+2025-01-21,Donatello,24,5304,5087.0,130,77,Quality Issue
+2025-01-21,Michelangelo,24,4998,5692.0,15,81,Equipment Fault
+2025-01-22,Leonardo,24,5100,5187.0,147,83,Equipment Fault
+2025-01-22,Raphael,24,4896,4755.0,138,62,Material Shortage
+2025-01-22,Donatello,24,5304,5078.0,100,92,Changeover
+2025-01-22,Michelangelo,24,4998,5445.0,79,77,Equipment Fault
+2025-01-23,Leonardo,24,5100,5940.0,0,79,No Downtime
+2025-01-23,Raphael,24,4896,4775.0,129,66,Changeover
+2025-01-23,Donatello,24,5304,5502.0,5,83,Equipment Fault
+2025-01-23,Michelangelo,24,4998,4735.0,124,78,Changeover
+2025-01-24,Leonardo,24,5100,5841.0,2,94,Equipment Fault
+2025-01-24,Raphael,24,4896,4511.0,54,48,Material Shortage
+2025-01-24,Donatello,24,5304,5131.0,140,73,Changeover
+2025-01-24,Michelangelo,24,4998,5004.0,151,72,Maintenance
+2025-01-25,Leonardo,24,5100,5428.0,82,73,Changeover
+2025-01-25,Raphael,24,4896,5343.0,25,81,Changeover
+2025-01-25,Donatello,24,5304,4848.0,28,81,Changeover
+2025-01-25,Michelangelo,24,4998,4852.0,9,62,Maintenance
+2025-01-26,Leonardo,24,5100,5057.0,175,73,Changeover
+2025-01-26,Raphael,24,4896,5002.0,167,69,Changeover
+2025-01-26,Donatello,24,5304,5359.0,9,73,Maintenance
+2025-01-26,Michelangelo,24,4998,5116.0,34,64,Changeover
+2025-01-27,Leonardo,24,5100,5621.0,83,84,Quality Issue
+2025-01-27,Raphael,24,4896,4570.0,128,70,Quality Issue
+2025-01-27,Donatello,24,5304,5403.0,46,71,Changeover
+2025-01-27,Michelangelo,24,4998,4999.0,115,72,Changeover
+2025-01-28,Leonardo,24,5100,5713.0,125,86,Quality Issue
+2025-01-28,Raphael,24,4896,5071.0,73,79,Maintenance
+2025-01-28,Donatello,24,5304,4943.0,142,80,Changeover
+2025-01-28,Michelangelo,24,4998,4699.0,110,64,Equipment Fault
+2025-01-29,Leonardo,24,5100,4969.0,166,84,Maintenance
+2025-01-29,Raphael,24,4896,5023.0,6,73,Quality Issue
+2025-01-29,Donatello,24,5304,4955.0,62,69,Maintenance
+2025-01-29,Michelangelo,24,4998,5205.0,99,75,Quality Issue
+2025-01-30,Leonardo,24,5100,5593.0,69,72,Material Shortage
+2025-01-30,Raphael,24,4896,5063.0,89,78,Maintenance
+2025-01-30,Donatello,24,5304,5397.0,88,84,Equipment Fault
+2025-01-30,Michelangelo,24,4998,4870.0,31,86,Material Shortage
+2025-01-31,Leonardo,24,5100,5007.0,128,73,Material Shortage
+2025-01-31,Raphael,24,4896,5059.0,27,74,Material Shortage
+2025-01-31,Donatello,24,5304,5312.0,26,75,Equipment Fault
+2025-01-31,Michelangelo,24,4998,5239.0,127,65,Maintenance
+2025-02-01,Leonardo,24,5100,5426.0,128,78,Equipment Fault
+2025-02-01,Raphael,24,4896,5074.0,30,67,Maintenance
+2025-02-01,Donatello,24,5304,5892.0,7,90,Quality Issue
+2025-02-01,Michelangelo,24,4998,5111.0,78,74,Equipment Fault
+2025-02-02,Leonardo,24,5100,5415.0,34,80,Changeover
+2025-02-02,Raphael,24,4896,4897.0,52,69,Equipment Fault
+2025-02-02,Donatello,24,5304,5145.0,134,90,Material Shortage
+2025-02-02,Michelangelo,24,4998,5231.0,97,91,Quality Issue
+2025-02-03,Leonardo,24,5100,5192.0,77,90,Maintenance
+2025-02-03,Raphael,24,4896,4487.0,164,66,Equipment Fault
+2025-02-03,Donatello,24,5304,4867.0,113,80,Material Shortage
+2025-02-03,Michelangelo,24,4998,5049.0,114,75,Maintenance
+2025-02-04,Leonardo,24,5100,5366.0,102,82,Quality Issue
+2025-02-04,Raphael,24,4896,5392.0,1,72,Quality Issue
+2025-02-04,Donatello,24,5304,4728.0,146,78,Changeover
+2025-02-04,Michelangelo,24,4998,4889.0,79,80,Changeover
+2025-02-05,Leonardo,24,5100,5136.0,158,85,Changeover
+2025-02-05,Raphael,24,4896,4498.0,178,78,Changeover
+2025-02-05,Donatello,24,5304,5604.0,9,77,Material Shortage
+2025-02-05,Michelangelo,24,4998,4895.0,67,71,Quality Issue
+2025-02-06,Leonardo,24,5100,5505.0,18,74,Maintenance
+2025-02-06,Raphael,24,4896,4736.0,112,66,Equipment Fault
+2025-02-06,Donatello,24,5304,5352.0,126,74,Changeover
+2025-02-06,Michelangelo,24,4998,5301.0,162,92,Changeover
+2025-02-07,Leonardo,24,5100,5113.0,128,71,Quality Issue
+2025-02-07,Raphael,24,4896,4636.0,106,67,Maintenance
+2025-02-07,Donatello,24,5304,5363.0,81,90,Material Shortage
+2025-02-07,Michelangelo,24,4998,5187.0,129,70,Material Shortage
+2025-02-08,Leonardo,24,5100,5842.0,89,85,Maintenance
+2025-02-08,Raphael,24,4896,4433.0,165,71,Changeover
+2025-02-08,Donatello,24,5304,5332.0,54,83,Material Shortage
+2025-02-08,Michelangelo,24,4998,4771.0,82,77,Changeover
+2025-02-09,Leonardo,24,5100,4979.0,177,76,Material Shortage
+2025-02-09,Raphael,24,4896,5235.0,51,83,Maintenance
+2025-02-09,Donatello,24,5304,5378.0,54,95,Quality Issue
+2025-02-09,Michelangelo,24,4998,5416.0,58,87,Material Shortage
+2025-02-10,Leonardo,24,5100,4892.0,171,81,Changeover
+2025-02-10,Raphael,24,4896,4820.0,180,66,Material Shortage
+2025-02-10,Donatello,24,5304,5357.0,57,92,Maintenance
+2025-02-10,Michelangelo,24,4998,4319.0,172,66,Quality Issue
+2025-02-11,Leonardo,24,5100,5391.0,9,86,Maintenance
+2025-02-11,Raphael,24,4896,5423.0,44,81,Quality Issue
+2025-02-11,Donatello,24,5304,5318.0,115,82,Material Shortage
+2025-02-11,Michelangelo,24,4998,5433.0,69,79,Equipment Fault
+2025-02-12,Leonardo,24,5100,5400.0,75,89,Equipment Fault
+2025-02-12,Raphael,24,4896,4356.0,156,66,Quality Issue
+2025-02-12,Donatello,24,5304,5146.0,84,83,Material Shortage
+2025-02-12,Michelangelo,24,4998,4574.0,152,65,Maintenance
+2025-02-13,Leonardo,24,5100,5056.0,87,77,Quality Issue
+2025-02-13,Raphael,24,4896,5414.0,8,71,Changeover
+2025-02-13,Donatello,24,5304,5641.0,16,83,Changeover
+2025-02-13,Michelangelo,24,4998,4903.0,1,72,Changeover
+2025-02-14,Leonardo,24,5100,5023.0,41,63,Equipment Fault
+2025-02-14,Raphael,24,4896,5350.0,106,73,Equipment Fault
+2025-02-14,Donatello,24,5304,4808.0,180,71,Changeover
+2025-02-14,Michelangelo,24,4998,5147.0,154,77,Equipment Fault
+2025-02-15,Leonardo,24,5100,5412.0,115,77,Changeover
+2025-02-15,Raphael,24,4896,5111.0,57,70,Equipment Fault
+2025-02-15,Donatello,24,5304,5336.0,152,76,Maintenance
+2025-02-15,Michelangelo,24,4998,5376.0,128,82,Changeover
+2025-02-16,Leonardo,24,5100,5325.0,121,79,Changeover
+2025-02-16,Raphael,24,4896,4827.0,125,58,Changeover
+2025-02-16,Donatello,24,5304,5098.0,104,61,Changeover
+2025-02-16,Michelangelo,24,4998,5072.0,105,71,Equipment Fault
+2025-02-17,Leonardo,24,5100,4861.0,130,71,Quality Issue
+2025-02-17,Raphael,24,4896,4796.0,9,63,Maintenance
+2025-02-17,Donatello,24,5304,5661.0,28,82,Equipment Fault
+2025-02-17,Michelangelo,24,4998,5079.0,41,78,Quality Issue
+2025-02-18,Leonardo,24,5100,5613.0,96,88,Equipment Fault
+2025-02-18,Raphael,24,4896,4768.0,131,80,Material Shortage
+2025-02-18,Donatello,24,5304,5034.0,77,56,Material Shortage
+2025-02-18,Michelangelo,24,4998,5311.0,73,69,Changeover
+2025-02-19,Leonardo,24,5100,5906.0,48,87,Equipment Fault
+2025-02-19,Raphael,24,4896,4699.0,32,52,Equipment Fault
+2025-02-19,Donatello,24,5304,5525.0,74,71,Material Shortage
+2025-02-19,Michelangelo,24,4998,5072.0,93,76,Material Shortage
+2025-02-20,Leonardo,24,5100,5301.0,78,86,Changeover
+2025-02-20,Raphael,24,4896,5570.0,134,73,Changeover
+2025-02-20,Donatello,24,5304,5388.0,1,91,Equipment Fault
+2025-02-20,Michelangelo,24,4998,5121.0,108,85,Quality Issue
+2025-02-21,Leonardo,24,5100,5579.0,60,78,Material Shortage
+2025-02-21,Raphael,24,4896,4938.0,29,66,Quality Issue
+2025-02-21,Donatello,24,5304,4914.0,105,76,Quality Issue
+2025-02-21,Michelangelo,24,4998,4817.0,159,81,Equipment Fault
+2025-02-22,Leonardo,24,5100,5326.0,23,96,Material Shortage
+2025-02-22,Raphael,24,4896,4771.0,8,71,Material Shortage
+2025-02-22,Donatello,24,5304,5372.0,24,79,Material Shortage
+2025-02-22,Michelangelo,24,4998,5209.0,53,69,Maintenance
+2025-02-23,Leonardo,24,5100,5025.0,134,76,Material Shortage
+2025-02-23,Raphael,24,4896,4814.0,111,85,Material Shortage
+2025-02-23,Donatello,24,5304,5256.0,94,83,Equipment Fault
+2025-02-23,Michelangelo,24,4998,5042.0,133,82,Maintenance
+2025-02-24,Leonardo,24,5100,5811.0,109,82,Equipment Fault
+2025-02-24,Raphael,24,4896,4498.0,170,72,Quality Issue
+2025-02-24,Donatello,24,5304,5630.0,33,86,Changeover
+2025-02-24,Michelangelo,24,4998,5724.0,44,90,Maintenance
+2025-02-25,Leonardo,24,5100,5710.0,6,92,Maintenance
+2025-02-25,Raphael,24,4896,5113.0,170,87,Equipment Fault
+2025-02-25,Donatello,24,5304,5361.0,65,80,Maintenance
+2025-02-25,Michelangelo,24,4998,5527.0,22,70,Quality Issue
+2025-02-26,Leonardo,24,5100,5848.0,29,76,Equipment Fault
+2025-02-26,Raphael,24,4896,5361.0,45,72,Equipment Fault
+2025-02-26,Donatello,24,5304,4738.0,175,63,Quality Issue
+2025-02-26,Michelangelo,24,4998,5351.0,72,84,Material Shortage
+2025-02-27,Leonardo,24,5100,5224.0,151,87,Equipment Fault
+2025-02-27,Raphael,24,4896,5556.0,27,75,Material Shortage
+2025-02-27,Donatello,24,5304,5097.0,96,62,Changeover
+2025-02-27,Michelangelo,24,4998,5157.0,79,72,Maintenance
+2025-02-28,Leonardo,24,5100,5057.0,144,71,Maintenance
+2025-02-28,Raphael,24,4896,5375.0,23,78,Changeover
+2025-02-28,Donatello,24,5304,4892.0,130,66,Material Shortage
+2025-02-28,Michelangelo,24,4998,5329.0,83,86,Quality Issue
+2025-03-01,Leonardo,24,5100,5742.0,16,80,Maintenance
+2025-03-01,Raphael,24,4896,4931.0,122,68,Maintenance
+2025-03-01,Donatello,24,5304,5328.0,129,82,Equipment Fault
+2025-03-01,Michelangelo,24,4998,5476.0,66,83,Changeover
+2025-03-02,Leonardo,24,5100,5450.0,59,85,Material Shortage
+2025-03-02,Raphael,24,4896,5182.0,75,79,Maintenance
+2025-03-02,Donatello,24,5304,5171.0,58,75,Changeover
+2025-03-02,Michelangelo,24,4998,4754.0,120,66,Maintenance
+2025-03-03,Leonardo,24,5100,4764.0,170,77,Equipment Fault
+2025-03-03,Raphael,24,4896,4875.0,155,71,Material Shortage
+2025-03-03,Donatello,24,5304,5024.0,98,69,Material Shortage
+2025-03-03,Michelangelo,24,4998,5042.0,126,70,Material Shortage
+2025-03-04,Leonardo,24,5100,5195.0,94,72,Material Shortage
+2025-03-04,Raphael,24,4896,5034.0,72,69,Quality Issue
+2025-03-04,Donatello,24,5304,5555.0,31,84,Maintenance
+2025-03-04,Michelangelo,24,4998,5049.0,169,71,Maintenance
+2025-03-05,Leonardo,24,5100,4984.0,146,90,Material Shortage
+2025-03-05,Raphael,24,4896,5085.0,44,82,Equipment Fault
+2025-03-05,Donatello,24,5304,5433.0,113,76,Equipment Fault
+2025-03-05,Michelangelo,24,4998,5243.0,82,70,Material Shortage
+2025-03-06,Leonardo,24,5100,5373.0,51,94,Material Shortage
+2025-03-06,Raphael,24,4896,5140.0,39,75,Changeover
+2025-03-06,Donatello,24,5304,5379.0,24,86,Equipment Fault
+2025-03-06,Michelangelo,24,4998,4891.0,151,71,Quality Issue
+2025-03-07,Leonardo,24,5100,5256.0,72,70,Material Shortage
+2025-03-07,Raphael,24,4896,4902.0,112,57,Equipment Fault
+2025-03-07,Donatello,24,5304,4782.0,81,70,Maintenance
+2025-03-07,Michelangelo,24,4998,5288.0,20,83,Maintenance
+2025-03-08,Leonardo,24,5100,4962.0,144,66,Material Shortage
+2025-03-08,Raphael,24,4896,5102.0,118,78,Material Shortage
+2025-03-08,Donatello,24,5304,5530.0,32,93,Material Shortage
+2025-03-08,Michelangelo,24,4998,5455.0,76,82,Material Shortage
+2025-03-09,Leonardo,24,5100,5532.0,48,82,Quality Issue
+2025-03-09,Raphael,24,4896,5295.0,26,80,Quality Issue
+2025-03-09,Donatello,24,5304,5135.0,41,84,Material Shortage
+2025-03-09,Michelangelo,24,4998,5453.0,0,92,No Downtime
+2025-03-10,Leonardo,24,5100,5088.0,4,87,Quality Issue
+2025-03-10,Raphael,24,4896,5025.0,26,72,Quality Issue
+2025-03-10,Donatello,24,5304,5133.0,98,82,Quality Issue
+2025-03-10,Michelangelo,24,4998,5018.0,133,83,Maintenance
+2025-03-11,Leonardo,24,5100,5260.0,74,83,Material Shortage
+2025-03-11,Raphael,24,4896,5278.0,39,81,Maintenance
+2025-03-11,Donatello,24,5304,5515.0,7,80,Equipment Fault
+2025-03-11,Michelangelo,24,4998,5324.0,148,57,Equipment Fault
+2025-03-12,Leonardo,24,5100,5165.0,111,75,Changeover
+2025-03-12,Raphael,24,4896,4902.0,39,75,Material Shortage
+2025-03-12,Donatello,24,5304,4831.0,96,82,Quality Issue
+2025-03-12,Michelangelo,24,4998,5222.0,8,68,Changeover
+2025-03-13,Leonardo,24,5100,5269.0,136,80,Equipment Fault
+2025-03-13,Raphael,24,4896,4918.0,48,75,Quality Issue
+2025-03-13,Donatello,24,5304,5401.0,1,76,Material Shortage
+2025-03-13,Michelangelo,24,4998,5343.0,38,86,Material Shortage
+2025-03-14,Leonardo,24,5100,5290.0,152,77,Quality Issue
+2025-03-14,Raphael,24,4896,4390.0,169,65,Changeover
+2025-03-14,Donatello,24,5304,5536.0,18,74,Equipment Fault
+2025-03-14,Michelangelo,24,4998,5059.0,76,85,Equipment Fault
+2025-03-15,Leonardo,24,5100,5403.0,95,73,Material Shortage
+2025-03-15,Raphael,24,4896,5017.0,64,76,Equipment Fault
+2025-03-15,Donatello,24,5304,4865.0,83,82,Equipment Fault
+2025-03-15,Michelangelo,24,4998,5297.0,112,74,Changeover
+2025-03-16,Leonardo,24,5100,5493.0,11,72,Equipment Fault
+2025-03-16,Raphael,24,4896,4785.0,58,76,Equipment Fault
+2025-03-16,Donatello,24,5304,4952.0,143,80,Material Shortage
+2025-03-16,Michelangelo,24,4998,5522.0,105,97,Equipment Fault
+2025-03-17,Leonardo,24,5100,5148.0,104,80,Maintenance
+2025-03-17,Raphael,24,4896,4959.0,64,94,Quality Issue
+2025-03-17,Donatello,24,5304,5201.0,139,68,Changeover
+2025-03-17,Michelangelo,24,4998,5381.0,59,68,Quality Issue
+2025-03-18,Leonardo,24,5100,4998.0,175,74,Maintenance
+2025-03-18,Raphael,24,4896,5324.0,62,87,Changeover
+2025-03-18,Donatello,24,5304,4941.0,141,69,Maintenance
+2025-03-18,Michelangelo,24,4998,5310.0,101,67,Maintenance
+2025-03-19,Leonardo,24,5100,5189.0,153,68,Equipment Fault
+2025-03-19,Raphael,24,4896,4887.0,71,63,Quality Issue
+2025-03-19,Donatello,24,5304,4846.0,27,85,Equipment Fault
+2025-03-19,Michelangelo,24,4998,4998.0,154,71,Maintenance
+2025-03-20,Leonardo,24,5100,5201.0,178,83,Material Shortage
+2025-03-20,Raphael,24,4896,4953.0,67,80,Material Shortage
+2025-03-20,Donatello,24,5304,4908.0,43,86,Maintenance
+2025-03-20,Michelangelo,24,4998,4625.0,174,51,Maintenance
+2025-03-21,Leonardo,24,5100,5789.0,21,92,Maintenance
+2025-03-21,Raphael,24,4896,4584.0,18,63,Quality Issue
+2025-03-21,Donatello,24,5304,4763.0,169,64,Material Shortage
+2025-03-21,Michelangelo,24,4998,5096.0,66,80,Quality Issue
+2025-03-22,Leonardo,24,5100,5125.0,132,63,Quality Issue
+2025-03-22,Raphael,24,4896,4999.0,158,70,Changeover
+2025-03-22,Donatello,24,5304,4992.0,20,68,Quality Issue
+2025-03-22,Michelangelo,24,4998,5343.0,68,84,Equipment Fault
+2025-03-23,Leonardo,24,5100,4795.0,103,61,Quality Issue
+2025-03-23,Raphael,24,4896,5244.0,34,71,Material Shortage
+2025-03-23,Donatello,24,5304,4757.0,179,77,Changeover
+2025-03-23,Michelangelo,24,4998,5033.0,157,91,Maintenance
+2025-03-24,Leonardo,24,5100,5229.0,165,90,Equipment Fault
+2025-03-24,Raphael,24,4896,5124.0,21,81,Quality Issue
+2025-03-24,Donatello,24,5304,4392.0,179,71,Material Shortage
+2025-03-24,Michelangelo,24,4998,5588.0,11,74,Equipment Fault
+2025-03-25,Leonardo,24,5100,5535.0,54,67,Changeover
+2025-03-25,Raphael,24,4896,5241.0,98,85,Equipment Fault
+2025-03-25,Donatello,24,5304,4467.0,156,77,Material Shortage
+2025-03-25,Michelangelo,24,4998,4976.0,69,81,Changeover
+2025-03-26,Leonardo,24,5100,5972.0,35,87,Changeover
+2025-03-26,Raphael,24,4896,4243.0,168,62,Material Shortage
+2025-03-26,Donatello,24,5304,4710.0,168,65,Maintenance
+2025-03-26,Michelangelo,24,4998,6096.0,11,100,Quality Issue
+2025-03-27,Leonardo,24,5100,5631.0,85,105,Equipment Fault
+2025-03-27,Raphael,24,4896,5096.0,40,64,Equipment Fault
+2025-03-27,Donatello,24,5304,5114.0,111,72,Equipment Fault
+2025-03-27,Michelangelo,24,4998,5502.0,58,107,Quality Issue
+2025-03-28,Leonardo,24,5100,4696.0,148,59,Material Shortage
+2025-03-28,Raphael,24,4896,5114.0,19,84,Equipment Fault
+2025-03-28,Donatello,24,5304,4485.0,176,65,Equipment Fault
+2025-03-28,Michelangelo,24,4998,5561.0,12,64,Equipment Fault
+2025-03-29,Leonardo,24,5100,5322.0,129,82,Quality Issue
+2025-03-29,Raphael,24,4896,5867.0,10,82,Material Shortage
+2025-03-29,Donatello,24,5304,5444.0,78,102,Equipment Fault
+2025-03-29,Michelangelo,24,4998,5187.0,119,87,Maintenance
+2025-03-30,Leonardo,24,5100,5283.0,8,74,Changeover
+2025-03-30,Raphael,24,4896,4836.0,133,69,Material Shortage
+2025-03-30,Donatello,24,5304,5363.0,20,86,Quality Issue
+2025-03-30,Michelangelo,24,4998,4644.0,135,71,Equipment Fault
+2025-03-31,Leonardo,24,5100,5572.0,71,66,Equipment Fault
+2025-03-31,Raphael,24,4896,5306.0,52,79,Equipment Fault
+2025-03-31,Donatello,24,5304,5031.0,142,78,Maintenance
+2025-03-31,Michelangelo,24,4998,5191.0,86,72,Changeover
+2025-04-01,Leonardo,24,5100,5212.0,43,88,Changeover
+2025-04-01,Raphael,24,4896,4645.0,141,71,Maintenance
+2025-04-01,Donatello,24,5304,5312.0,32,87,Changeover
+2025-04-01,Michelangelo,24,4998,5397.0,31,85,Changeover
+2025-04-02,Leonardo,24,5100,5588.0,66,86,Equipment Fault
+2025-04-02,Raphael,24,4896,4776.0,23,57,Changeover
+2025-04-02,Donatello,24,5304,5107.0,85,88,Material Shortage
+2025-04-02,Michelangelo,24,4998,5058.0,111,82,Equipment Fault
+2025-04-03,Leonardo,24,5100,5430.0,89,81,Maintenance
+2025-04-03,Raphael,24,4896,5219.0,73,63,Changeover
+2025-04-03,Donatello,24,5304,5444.0,29,80,Changeover
+2025-04-03,Michelangelo,24,4998,5249.0,56,80,Maintenance
+2025-04-04,Leonardo,24,5100,5365.0,111,85,Changeover
+2025-04-04,Raphael,24,4896,4956.0,53,73,Maintenance
+2025-04-04,Donatello,24,5304,5291.0,0,72,No Downtime
+2025-04-04,Michelangelo,24,4998,5018.0,123,78,Material Shortage
+2025-04-05,Leonardo,24,5100,5503.0,61,88,Equipment Fault
+2025-04-05,Raphael,24,4896,4665.0,174,76,Quality Issue
+2025-04-05,Donatello,24,5304,4724.0,104,76,Quality Issue
+2025-04-05,Michelangelo,24,4998,5537.0,68,81,Equipment Fault
+2025-04-06,Leonardo,24,5100,4999.0,131,76,Material Shortage
+2025-04-06,Raphael,24,4896,4204.0,146,66,Changeover
+2025-04-06,Donatello,24,5304,4749.0,102,55,Material Shortage
+2025-04-06,Michelangelo,24,4998,5052.0,74,73,Maintenance
+2025-04-07,Leonardo,24,5100,5351.0,12,85,Quality Issue
+2025-04-07,Raphael,24,4896,5462.0,44,84,Maintenance
+2025-04-07,Donatello,24,5304,5345.0,73,89,Maintenance
+2025-04-07,Michelangelo,24,4998,5143.0,83,82,Maintenance
+2025-04-08,Leonardo,24,5100,5835.0,4,81,Quality Issue
+2025-04-08,Raphael,24,4896,4749.0,170,70,Material Shortage
+2025-04-08,Donatello,24,5304,5138.0,142,70,Changeover
+2025-04-08,Michelangelo,24,4998,5374.0,115,93,Quality Issue
+2025-04-09,Leonardo,24,5100,5615.0,94,83,Quality Issue
+2025-04-09,Raphael,24,4896,5305.0,9,71,Quality Issue
+2025-04-09,Donatello,24,5304,4909.0,28,73,Quality Issue
+2025-04-09,Michelangelo,24,4998,4829.0,169,77,Quality Issue
+2025-04-10,Leonardo,24,5100,4996.0,76,81,Quality Issue
+2025-04-10,Raphael,24,4896,5527.0,21,82,Changeover
+2025-04-10,Donatello,24,5304,5139.0,173,64,Equipment Fault
+2025-04-10,Michelangelo,24,4998,4989.0,165,90,Equipment Fault
+2025-04-11,Leonardo,24,5100,5729.0,147,86,Changeover
+2025-04-11,Raphael,24,4896,5110.0,166,75,Maintenance
+2025-04-11,Donatello,24,5304,5237.0,17,75,Quality Issue
+2025-04-11,Michelangelo,24,4998,5367.0,51,77,Quality Issue
+2025-04-12,Leonardo,24,5100,5828.0,37,84,Changeover
+2025-04-12,Raphael,24,4896,4818.0,60,64,Changeover
+2025-04-12,Donatello,24,5304,5332.0,85,48,Maintenance
+2025-04-12,Michelangelo,24,4998,5454.0,9,85,Material Shortage
+2025-04-13,Leonardo,24,5100,5186.0,94,75,Quality Issue
+2025-04-13,Raphael,24,4896,4615.0,156,73,Quality Issue
+2025-04-13,Donatello,24,5304,4919.0,73,77,Maintenance
+2025-04-13,Michelangelo,24,4998,6036.0,4,93,Quality Issue
+2025-04-14,Leonardo,24,5100,5433.0,56,91,Material Shortage
+2025-04-14,Raphael,24,4896,5332.0,36,69,Quality Issue
+2025-04-14,Donatello,24,5304,5220.0,30,85,Material Shortage
+2025-04-14,Michelangelo,24,4998,4574.0,163,69,Changeover
+2025-04-15,Leonardo,24,5100,5953.0,68,89,Equipment Fault
+2025-04-15,Raphael,24,4896,5008.0,12,78,Maintenance
+2025-04-15,Donatello,24,5304,5222.0,12,83,Changeover
+2025-04-15,Michelangelo,24,4998,5812.0,30,100,Quality Issue
+2025-04-16,Leonardo,24,5100,4825.0,172,63,Equipment Fault
+2025-04-16,Raphael,24,4896,4724.0,124,67,Equipment Fault
+2025-04-16,Donatello,24,5304,4879.0,117,64,Changeover
+2025-04-16,Michelangelo,24,4998,5052.0,164,70,Material Shortage
+2025-04-17,Leonardo,24,5100,5254.0,59,85,Quality Issue
+2025-04-17,Raphael,24,4896,4545.0,125,68,Equipment Fault
+2025-04-17,Donatello,24,5304,4808.0,150,78,Maintenance
+2025-04-17,Michelangelo,24,4998,5440.0,134,88,Equipment Fault
+2025-04-18,Leonardo,24,5100,5624.0,116,78,Changeover
+2025-04-18,Raphael,24,4896,4305.0,108,80,Quality Issue
+2025-04-18,Donatello,24,5304,5393.0,100,91,Equipment Fault
+2025-04-18,Michelangelo,24,4998,5469.0,84,85,Maintenance
+2025-04-19,Leonardo,24,5100,5162.0,116,81,Quality Issue
+2025-04-19,Raphael,24,4896,4930.0,78,64,Equipment Fault
+2025-04-19,Donatello,24,5304,4818.0,174,72,Quality Issue
+2025-04-19,Michelangelo,24,4998,5301.0,30,85,Quality Issue
+2025-04-20,Leonardo,24,5100,5522.0,45,87,Equipment Fault
+2025-04-20,Raphael,24,4896,4739.0,163,93,Equipment Fault
+2025-04-20,Donatello,24,5304,5002.0,68,77,Changeover
+2025-04-20,Michelangelo,24,4998,5565.0,95,92,Equipment Fault
+2025-04-21,Leonardo,24,5100,5794.0,6,81,Material Shortage
+2025-04-21,Raphael,24,4896,5462.0,58,86,Equipment Fault
+2025-04-21,Donatello,24,5304,5354.0,95,93,Material Shortage
+2025-04-21,Michelangelo,24,4998,4885.0,23,69,Maintenance
+2025-04-22,Leonardo,24,5100,5686.0,20,92,Changeover
+2025-04-22,Raphael,24,4896,5305.0,32,70,Quality Issue
+2025-04-22,Donatello,24,5304,5584.0,4,75,Material Shortage
+2025-04-22,Michelangelo,24,4998,4672.0,153,61,Changeover
+2025-04-23,Leonardo,24,5100,5294.0,113,71,Changeover
+2025-04-23,Raphael,24,4896,4619.0,161,70,Quality Issue
+2025-04-23,Donatello,24,5304,4782.0,146,58,Maintenance
+2025-04-23,Michelangelo,24,4998,5529.0,119,89,Maintenance
+2025-04-24,Leonardo,24,5100,5546.0,132,84,Maintenance
+2025-04-24,Raphael,24,4896,4741.0,8,74,Changeover
+2025-04-24,Donatello,24,5304,4618.0,156,75,Quality Issue
+2025-04-24,Michelangelo,24,4998,5050.0,85,82,Maintenance
+2025-04-25,Leonardo,24,5100,5337.0,15,118,Equipment Fault
+2025-04-25,Raphael,24,4896,5346.0,31,65,Changeover
+2025-04-25,Donatello,24,5304,5509.0,34,95,Material Shortage
+2025-04-25,Michelangelo,24,4998,4363.0,99,69,Maintenance
+2025-04-26,Leonardo,24,5100,4952.0,90,66,Equipment Fault
+2025-04-26,Raphael,24,4896,4700.0,27,76,Quality Issue
+2025-04-26,Donatello,24,5304,4968.0,98,78,Quality Issue
+2025-04-26,Michelangelo,24,4998,5507.0,56,81,Changeover
+2025-04-27,Leonardo,24,5100,5618.0,107,77,Material Shortage
+2025-04-27,Raphael,24,4896,4666.0,170,83,Maintenance
+2025-04-27,Donatello,24,5304,4763.0,106,69,Material Shortage
+2025-04-27,Michelangelo,24,4998,4545.0,111,71,Equipment Fault
+2025-04-28,Leonardo,24,5100,4984.0,121,69,Maintenance
+2025-04-28,Raphael,24,4896,4864.0,122,75,Material Shortage
+2025-04-28,Donatello,24,5304,5535.0,4,95,Material Shortage
+2025-04-28,Michelangelo,24,4998,4643.0,153,67,Equipment Fault
+2025-04-29,Leonardo,24,5100,5276.0,63,81,Quality Issue
+2025-04-29,Raphael,24,4896,4537.0,160,65,Maintenance
+2025-04-29,Donatello,24,5304,5067.0,82,80,Material Shortage
+2025-04-29,Michelangelo,24,4998,5348.0,25,72,Material Shortage
+2025-04-30,Leonardo,24,5100,5693.0,55,88,Material Shortage
+2025-04-30,Raphael,24,4896,5451.0,67,89,Quality Issue
+2025-04-30,Donatello,24,5304,4973.0,138,67,Changeover
+2025-04-30,Michelangelo,24,4998,4776.0,146,81,Quality Issue
+2025-05-01,Leonardo,24,5100,5786.0,17,77,Maintenance
+2025-05-01,Raphael,24,4896,4801.0,141,69,Maintenance
+2025-05-01,Donatello,24,5304,5011.0,90,80,Material Shortage
+2025-05-01,Michelangelo,24,4998,5154.0,114,72,Material Shortage
+2025-05-02,Leonardo,24,5100,5256.0,34,91,Maintenance
+2025-05-02,Raphael,24,4896,4957.0,2,77,Material Shortage
+2025-05-02,Donatello,24,5304,5031.0,131,88,Equipment Fault
+2025-05-02,Michelangelo,24,4998,5013.0,171,77,Material Shortage
+2025-05-03,Leonardo,24,5100,5743.0,29,100,Changeover
+2025-05-03,Raphael,24,4896,4882.0,81,81,Material Shortage
+2025-05-03,Donatello,24,5304,5409.0,72,79,Quality Issue
+2025-05-03,Michelangelo,24,4998,4997.0,70,76,Quality Issue
+2025-05-04,Leonardo,24,5100,5934.0,72,97,Quality Issue
+2025-05-04,Raphael,24,4896,4815.0,63,64,Equipment Fault
+2025-05-04,Donatello,24,5304,5158.0,7,71,Quality Issue
+2025-05-04,Michelangelo,24,4998,5190.0,162,73,Maintenance
+2025-05-05,Leonardo,24,5100,5614.0,62,102,Material Shortage
+2025-05-05,Raphael,24,4896,5057.0,23,82,Material Shortage
+2025-05-05,Donatello,24,5304,5331.0,20,75,Maintenance
+2025-05-05,Michelangelo,24,4998,5162.0,93,77,Quality Issue
+2025-05-06,Leonardo,24,5100,5090.0,137,73,Changeover
+2025-05-06,Raphael,24,4896,4810.0,43,77,Quality Issue
+2025-05-06,Donatello,24,5304,4596.0,177,70,Quality Issue
+2025-05-06,Michelangelo,24,4998,4988.0,61,92,Material Shortage
+2025-05-07,Leonardo,24,5100,4969.0,144,75,Changeover
+2025-05-07,Raphael,24,4896,5140.0,96,72,Material Shortage
+2025-05-07,Donatello,24,5304,5549.0,89,89,Material Shortage
+2025-05-07,Michelangelo,24,4998,5267.0,17,69,Changeover
+2025-05-08,Leonardo,24,5100,5536.0,133,97,Changeover
+2025-05-08,Raphael,24,4896,4820.0,144,83,Quality Issue
+2025-05-08,Donatello,24,5304,5087.0,119,81,Changeover
+2025-05-08,Michelangelo,24,4998,5233.0,81,73,Changeover
+2025-05-09,Leonardo,24,5100,5187.0,165,85,Quality Issue
+2025-05-09,Raphael,24,4896,5033.0,77,87,Equipment Fault
+2025-05-09,Donatello,24,5304,4835.0,138,72,Changeover
+2025-05-09,Michelangelo,24,4998,5311.0,63,95,Maintenance
+2025-05-10,Leonardo,24,5100,5134.0,89,73,Material Shortage
+2025-05-10,Raphael,24,4896,4852.0,175,82,Changeover
+2025-05-10,Donatello,24,5304,5186.0,57,72,Maintenance
+2025-05-10,Michelangelo,24,4998,5154.0,47,70,Quality Issue
+2025-05-11,Leonardo,24,5100,5472.0,32,93,Material Shortage
+2025-05-11,Raphael,24,4896,4932.0,147,63,Maintenance
+2025-05-11,Donatello,24,5304,5472.0,47,83,Maintenance
+2025-05-11,Michelangelo,24,4998,5076.0,161,86,Material Shortage
+2025-05-12,Leonardo,24,5100,5527.0,129,82,Quality Issue
+2025-05-12,Raphael,24,4896,5559.0,18,72,Equipment Fault
+2025-05-12,Donatello,24,5304,4886.0,118,77,Material Shortage
+2025-05-12,Michelangelo,24,4998,4798.0,171,64,Quality Issue
+2025-05-13,Leonardo,24,5100,5209.0,155,79,Material Shortage
+2025-05-13,Raphael,24,4896,5038.0,45,75,Material Shortage
+2025-05-13,Donatello,24,5304,4926.0,80,72,Maintenance
+2025-05-13,Michelangelo,24,4998,6011.0,17,74,Equipment Fault
+2025-05-14,Leonardo,24,5100,4847.0,151,74,Changeover
+2025-05-14,Raphael,24,4896,4774.0,10,70,Quality Issue
+2025-05-14,Donatello,24,5304,5052.0,59,77,Material Shortage
+2025-05-14,Michelangelo,24,4998,5543.0,70,91,Material Shortage
+2025-05-15,Leonardo,24,5100,5399.0,128,75,Equipment Fault
+2025-05-15,Raphael,24,4896,5019.0,77,80,Quality Issue
+2025-05-15,Donatello,24,5304,5034.0,14,89,Quality Issue
+2025-05-15,Michelangelo,24,4998,5066.0,130,70,Quality Issue
+2025-05-16,Leonardo,24,5100,5291.0,135,79,Maintenance
+2025-05-16,Raphael,24,4896,5254.0,117,82,Changeover
+2025-05-16,Donatello,24,5304,5129.0,89,77,Material Shortage
+2025-05-16,Michelangelo,24,4998,5215.0,160,82,Maintenance
+2025-05-17,Leonardo,24,5100,4793.0,125,72,Maintenance
+2025-05-17,Raphael,24,4896,5581.0,7,100,Maintenance
+2025-05-17,Donatello,24,5304,4710.0,38,78,Material Shortage
+2025-05-17,Michelangelo,24,4998,5287.0,85,83,Equipment Fault
+2025-05-18,Leonardo,24,5100,4625.0,114,66,Changeover
+2025-05-18,Raphael,24,4896,4657.0,162,75,Material Shortage
+2025-05-18,Donatello,24,5304,5248.0,49,79,Quality Issue
+2025-05-18,Michelangelo,24,4998,5521.0,31,78,Maintenance
+2025-05-19,Leonardo,24,5100,5202.0,134,75,Equipment Fault
+2025-05-19,Raphael,24,4896,4727.0,14,63,Maintenance
+2025-05-19,Donatello,24,5304,5351.0,56,82,Quality Issue
+2025-05-19,Michelangelo,24,4998,5128.0,149,78,Maintenance
+2025-05-20,Leonardo,24,5100,5350.0,118,71,Changeover
+2025-05-20,Raphael,24,4896,5143.0,12,80,Quality Issue
+2025-05-20,Donatello,24,5304,4628.0,179,71,Maintenance
+2025-05-20,Michelangelo,24,4998,4808.0,156,85,Changeover
+2025-05-21,Leonardo,24,5100,5463.0,85,89,Maintenance
+2025-05-21,Raphael,24,4896,4938.0,99,85,Maintenance
+2025-05-21,Donatello,24,5304,5308.0,52,80,Maintenance
+2025-05-21,Michelangelo,24,4998,5778.0,86,94,Changeover
+2025-05-22,Leonardo,24,5100,5703.0,77,87,Quality Issue
+2025-05-22,Raphael,24,4896,5213.0,59,61,Maintenance
+2025-05-22,Donatello,24,5304,5353.0,103,93,Maintenance
+2025-05-22,Michelangelo,24,4998,5506.0,24,82,Quality Issue
+2025-05-23,Leonardo,24,5100,6250.0,53,82,Material Shortage
+2025-05-23,Raphael,24,4896,4997.0,137,84,Material Shortage
+2025-05-23,Donatello,24,5304,5025.0,55,80,Changeover
+2025-05-23,Michelangelo,24,4998,5501.0,107,65,Equipment Fault
+2025-05-24,Leonardo,24,5100,5599.0,36,88,Quality Issue
+2025-05-24,Raphael,24,4896,5541.0,44,87,Maintenance
+2025-05-24,Donatello,24,5304,5218.0,166,77,Changeover
+2025-05-24,Michelangelo,24,4998,4960.0,88,100,Material Shortage
+2025-05-25,Leonardo,24,5100,5600.0,17,73,Changeover
+2025-05-25,Raphael,24,4896,4540.0,35,61,Changeover
+2025-05-25,Donatello,24,5304,4886.0,153,65,Equipment Fault
+2025-05-25,Michelangelo,24,4998,5264.0,114,96,Equipment Fault
+2025-05-26,Leonardo,24,5100,5878.0,34,90,Quality Issue
+2025-05-26,Raphael,24,4896,4933.0,120,80,Material Shortage
+2025-05-26,Donatello,24,5304,5403.0,10,75,Maintenance
+2025-05-26,Michelangelo,24,4998,5259.0,8,77,Equipment Fault
+2025-05-27,Leonardo,24,5100,4494.0,152,61,Equipment Fault
+2025-05-27,Raphael,24,4896,4593.0,95,79,Quality Issue
+2025-05-27,Donatello,24,5304,4679.0,173,71,Quality Issue
+2025-05-27,Michelangelo,24,4998,4640.0,107,58,Maintenance
+2025-05-28,Leonardo,24,5100,5494.0,59,82,Maintenance
+2025-05-28,Raphael,24,4896,5114.0,9,87,Material Shortage
+2025-05-28,Donatello,24,5304,5092.0,170,86,Equipment Fault
+2025-05-28,Michelangelo,24,4998,5388.0,19,89,Material Shortage
+2025-05-29,Leonardo,24,5100,4791.0,167,81,Changeover
+2025-05-29,Raphael,24,4896,4863.0,110,55,Quality Issue
+2025-05-29,Donatello,24,5304,4986.0,179,84,Maintenance
+2025-05-29,Michelangelo,24,4998,5050.0,99,86,Equipment Fault
+2025-05-30,Leonardo,24,5100,5236.0,152,96,Equipment Fault
+2025-05-30,Raphael,24,4896,5290.0,9,86,Maintenance
+2025-05-30,Donatello,24,5304,4424.0,157,61,Changeover
+2025-05-30,Michelangelo,24,4998,5404.0,21,79,Equipment Fault
+2025-05-31,Leonardo,24,5100,4878.0,180,63,Changeover
+2025-05-31,Raphael,24,4896,5164.0,38,88,Material Shortage
+2025-05-31,Donatello,24,5304,5176.0,97,77,Changeover
+2025-05-31,Michelangelo,24,4998,5560.0,112,94,Material Shortage
+2025-06-01,Leonardo,24,5100,5150.0,146,85,Equipment Fault
+2025-06-01,Raphael,24,4896,4960.0,92,79,Equipment Fault
+2025-06-01,Donatello,24,5304,5679.0,99,83,Material Shortage
+2025-06-01,Michelangelo,24,4998,5293.0,98,80,Material Shortage
+2025-06-02,Leonardo,24,5100,5388.0,157,86,Quality Issue
+2025-06-02,Raphael,24,4896,5200.0,5,78,Quality Issue
+2025-06-02,Donatello,24,5304,5383.0,83,72,Equipment Fault
+2025-06-02,Michelangelo,24,4998,5077.0,118,87,Maintenance
+2025-06-03,Leonardo,24,5100,5529.0,28,96,Maintenance
+2025-06-03,Raphael,24,4896,5020.0,112,64,Equipment Fault
+2025-06-03,Donatello,24,5304,5426.0,64,74,Equipment Fault
+2025-06-03,Michelangelo,24,4998,5774.0,13,84,Equipment Fault
+2025-06-04,Leonardo,24,5100,5710.0,15,67,Material Shortage
+2025-06-04,Raphael,24,4896,5297.0,72,77,Equipment Fault
+2025-06-04,Donatello,24,5304,5206.0,102,83,Equipment Fault
+2025-06-04,Michelangelo,24,4998,4791.0,172,67,Equipment Fault
+2025-06-05,Leonardo,24,5100,4707.0,142,56,Changeover
+2025-06-05,Raphael,24,4896,4351.0,120,72,Changeover
+2025-06-05,Donatello,24,5304,5626.0,24,68,Quality Issue
+2025-06-05,Michelangelo,24,4998,5530.0,89,74,Equipment Fault
+2025-06-06,Leonardo,24,5100,5106.0,163,66,Maintenance
+2025-06-06,Raphael,24,4896,5036.0,103,81,Material Shortage
+2025-06-06,Donatello,24,5304,5134.0,106,72,Changeover
+2025-06-06,Michelangelo,24,4998,4974.0,89,84,Equipment Fault
+2025-06-07,Leonardo,24,5100,5248.0,45,74,Maintenance
+2025-06-07,Raphael,24,4896,5090.0,148,76,Material Shortage
+2025-06-07,Donatello,24,5304,5006.0,71,65,Equipment Fault
+2025-06-07,Michelangelo,24,4998,4877.0,134,85,Maintenance
+2025-06-08,Leonardo,24,5100,5344.0,165,82,Changeover
+2025-06-08,Raphael,24,4896,4988.0,71,68,Material Shortage
+2025-06-08,Donatello,24,5304,5439.0,70,88,Material Shortage
+2025-06-08,Michelangelo,24,4998,4722.0,84,72,Material Shortage
+2025-06-09,Leonardo,24,5100,5027.0,125,71,Quality Issue
+2025-06-09,Raphael,24,4896,4769.0,134,76,Material Shortage
+2025-06-09,Donatello,24,5304,4970.0,134,72,Material Shortage
+2025-06-09,Michelangelo,24,4998,5351.0,121,56,Quality Issue
+2025-06-10,Leonardo,24,5100,5042.0,145,74,Equipment Fault
+2025-06-10,Raphael,24,4896,4615.0,148,59,Equipment Fault
+2025-06-10,Donatello,24,5304,4749.0,132,72,Material Shortage
+2025-06-10,Michelangelo,24,4998,5370.0,147,75,Maintenance
+2025-06-11,Leonardo,24,5100,4855.0,145,77,Maintenance
+2025-06-11,Raphael,24,4896,4955.0,175,73,Equipment Fault
+2025-06-11,Donatello,24,5304,5198.0,95,67,Quality Issue
+2025-06-11,Michelangelo,24,4998,4949.0,179,78,Changeover
+2025-06-12,Leonardo,24,5100,5010.0,77,83,Changeover
+2025-06-12,Raphael,24,4896,5085.0,30,77,Equipment Fault
+2025-06-12,Donatello,24,5304,5341.0,6,90,Maintenance
+2025-06-12,Michelangelo,24,4998,5394.0,60,70,Changeover
+2025-06-13,Leonardo,24,5100,5261.0,96,77,Material Shortage
+2025-06-13,Raphael,24,4896,4800.0,31,70,Changeover
+2025-06-13,Donatello,24,5304,5118.0,179,66,Changeover
+2025-06-13,Michelangelo,24,4998,5407.0,5,79,Material Shortage
+2025-06-14,Leonardo,24,5100,6021.0,4,93,Changeover
+2025-06-14,Raphael,24,4896,5356.0,13,70,Maintenance
+2025-06-14,Donatello,24,5304,5040.0,109,61,Equipment Fault
+2025-06-14,Michelangelo,24,4998,5324.0,64,81,Quality Issue
+2025-06-15,Leonardo,24,5100,6000.0,16,85,Equipment Fault
+2025-06-15,Raphael,24,4896,4733.0,115,70,Maintenance
+2025-06-15,Donatello,24,5304,4711.0,128,84,Equipment Fault
+2025-06-15,Michelangelo,24,4998,5351.0,13,75,Maintenance
+2025-06-16,Leonardo,24,5100,5257.0,96,71,Maintenance
+2025-06-16,Raphael,24,4896,4649.0,122,71,Equipment Fault
+2025-06-16,Donatello,24,5304,5365.0,103,84,Material Shortage
+2025-06-16,Michelangelo,24,4998,5209.0,132,79,Quality Issue
+2025-06-17,Leonardo,24,5100,5390.0,86,78,Equipment Fault
+2025-06-17,Raphael,24,4896,4756.0,101,86,Quality Issue
+2025-06-17,Donatello,24,5304,5305.0,10,79,Material Shortage
+2025-06-17,Michelangelo,24,4998,5405.0,84,83,Material Shortage
+2025-06-18,Leonardo,24,5100,5142.0,110,83,Material Shortage
+2025-06-18,Raphael,24,4896,5666.0,8,82,Maintenance
+2025-06-18,Donatello,24,5304,4975.0,160,80,Equipment Fault
+2025-06-18,Michelangelo,24,4998,5351.0,42,80,Material Shortage
+2025-06-19,Leonardo,24,5100,5378.0,74,98,Quality Issue
+2025-06-19,Raphael,24,4896,5366.0,58,84,Material Shortage
+2025-06-19,Donatello,24,5304,4754.0,177,78,Material Shortage
+2025-06-19,Michelangelo,24,4998,5171.0,75,75,Changeover
+2025-06-20,Leonardo,24,5100,5013.0,117,67,Maintenance
+2025-06-20,Raphael,24,4896,4459.0,100,63,Equipment Fault
+2025-06-20,Donatello,24,5304,4704.0,166,72,Material Shortage
+2025-06-20,Michelangelo,24,4998,5301.0,21,77,Quality Issue
+2025-06-21,Leonardo,24,5100,5778.0,35,87,Maintenance
+2025-06-21,Raphael,24,4896,4837.0,16,59,Quality Issue
+2025-06-21,Donatello,24,5304,5219.0,72,68,Quality Issue
+2025-06-21,Michelangelo,24,4998,5979.0,19,76,Maintenance
+2025-06-22,Leonardo,24,5100,5142.0,73,83,Material Shortage
+2025-06-22,Raphael,24,4896,5310.0,36,69,Changeover
+2025-06-22,Donatello,24,5304,5116.0,87,77,Material Shortage
+2025-06-22,Michelangelo,24,4998,5103.0,68,77,Changeover
+2025-06-23,Leonardo,24,5100,5585.0,46,81,Quality Issue
+2025-06-23,Raphael,24,4896,4652.0,154,63,Changeover
+2025-06-23,Donatello,24,5304,5108.0,46,76,Quality Issue
+2025-06-23,Michelangelo,24,4998,4737.0,123,69,Quality Issue
+2025-06-24,Leonardo,24,5100,5338.0,129,89,Quality Issue
+2025-06-24,Raphael,24,4896,4461.0,159,73,Quality Issue
+2025-06-24,Donatello,24,5304,5028.0,28,85,Maintenance
+2025-06-24,Michelangelo,24,4998,4940.0,178,81,Equipment Fault
+2025-06-25,Leonardo,24,5100,5619.0,97,99,Equipment Fault
+2025-06-25,Raphael,24,4896,4891.0,144,64,Maintenance
+2025-06-25,Donatello,24,5304,4740.0,144,75,Changeover
+2025-06-25,Michelangelo,24,4998,4999.0,93,67,Material Shortage
+2025-06-26,Leonardo,24,5100,5243.0,167,78,Material Shortage
+2025-06-26,Raphael,24,4896,5191.0,98,81,Equipment Fault
+2025-06-26,Donatello,24,5304,5624.0,45,86,Changeover
+2025-06-26,Michelangelo,24,4998,5587.0,23,98,Maintenance
+2025-06-27,Leonardo,24,5100,5603.0,150,76,Changeover
+2025-06-27,Raphael,24,4896,4854.0,50,66,Equipment Fault
+2025-06-27,Donatello,24,5304,4542.0,168,69,Maintenance
+2025-06-27,Michelangelo,24,4998,5491.0,29,86,Equipment Fault
+2025-06-28,Leonardo,24,5100,5849.0,24,77,Maintenance
+2025-06-28,Raphael,24,4896,4965.0,38,70,Quality Issue
+2025-06-28,Donatello,24,5304,5336.0,12,72,Material Shortage
+2025-06-28,Michelangelo,24,4998,5816.0,15,92,Material Shortage
+2025-06-29,Leonardo,24,5100,5537.0,57,81,Maintenance
+2025-06-29,Raphael,24,4896,4641.0,160,74,Maintenance
+2025-06-29,Donatello,24,5304,5559.0,20,83,Changeover
+2025-06-29,Michelangelo,24,4998,5632.0,103,76,Quality Issue
+2025-06-30,Leonardo,24,5100,5170.0,84,81,Changeover
+2025-06-30,Raphael,24,4896,5113.0,142,73,Changeover
+2025-06-30,Donatello,24,5304,5087.0,104,78,Material Shortage
+2025-06-30,Michelangelo,24,4998,4744.0,115,75,Equipment Fault
+2025-07-01,Leonardo,24,5100,5813.0,123,80,Changeover
+2025-07-01,Raphael,24,4896,5022.0,166,76,Quality Issue
+2025-07-01,Donatello,24,5304,5500.0,91,91,Material Shortage
+2025-07-01,Michelangelo,24,4998,5327.0,48,83,Equipment Fault
+2025-07-02,Leonardo,24,5100,4742.0,165,75,Changeover
+2025-07-02,Raphael,24,4896,4943.0,74,90,Quality Issue
+2025-07-02,Donatello,24,5304,4725.0,97,74,Maintenance
+2025-07-02,Michelangelo,24,4998,5621.0,130,89,Equipment Fault
+2025-07-03,Leonardo,24,5100,4876.0,168,58,Changeover
+2025-07-03,Raphael,24,4896,4635.0,37,87,Maintenance
+2025-07-03,Donatello,24,5304,4684.0,163,77,Changeover
+2025-07-03,Michelangelo,24,4998,5347.0,8,104,Changeover
+2025-07-04,Leonardo,24,5100,5742.0,9,86,Maintenance
+2025-07-04,Raphael,24,4896,4917.0,173,94,Equipment Fault
+2025-07-04,Donatello,24,5304,4813.0,123,69,Material Shortage
+2025-07-04,Michelangelo,24,4998,5219.0,46,82,Material Shortage
+2025-07-05,Leonardo,24,5100,5374.0,117,83,Quality Issue
+2025-07-05,Raphael,24,4896,5451.0,29,78,Maintenance
+2025-07-05,Donatello,24,5304,5200.0,45,97,Maintenance
+2025-07-05,Michelangelo,24,4998,5310.0,23,81,Quality Issue
+2025-07-06,Leonardo,24,5100,5561.0,49,96,Changeover
+2025-07-06,Raphael,24,4896,4751.0,130,77,Changeover
+2025-07-06,Donatello,24,5304,5611.0,107,73,Quality Issue
+2025-07-06,Michelangelo,24,4998,5464.0,31,95,Changeover
+2025-07-07,Leonardo,24,5100,4991.0,60,82,Quality Issue
+2025-07-07,Raphael,24,4896,5176.0,0,85,No Downtime
+2025-07-07,Donatello,24,5304,4789.0,154,66,Changeover
+2025-07-07,Michelangelo,24,4998,5240.0,10,72,Material Shortage
+2025-07-08,Leonardo,24,5100,5457.0,14,81,Equipment Fault
+2025-07-08,Raphael,24,4896,5349.0,108,69,Changeover
+2025-07-08,Donatello,24,5304,4966.0,133,74,Changeover
+2025-07-08,Michelangelo,24,4998,5059.0,66,75,Quality Issue
+2025-07-09,Leonardo,24,5100,5223.0,170,78,Changeover
+2025-07-09,Raphael,24,4896,4657.0,131,62,Material Shortage
+2025-07-09,Donatello,24,5304,5242.0,88,81,Material Shortage
+2025-07-09,Michelangelo,24,4998,5181.0,126,68,Equipment Fault
+2025-07-10,Leonardo,24,5100,5426.0,97,80,Equipment Fault
+2025-07-10,Raphael,24,4896,4669.0,137,68,Equipment Fault
+2025-07-10,Donatello,24,5304,5517.0,31,73,Quality Issue
+2025-07-10,Michelangelo,24,4998,5808.0,126,83,Changeover
+2025-07-11,Leonardo,24,5100,5754.0,13,82,Maintenance
+2025-07-11,Raphael,24,4896,4928.0,59,84,Material Shortage
+2025-07-11,Donatello,24,5304,5010.0,23,78,Material Shortage
+2025-07-11,Michelangelo,24,4998,5312.0,93,82,Maintenance
+2025-07-12,Leonardo,24,5100,5278.0,129,86,Material Shortage
+2025-07-12,Raphael,24,4896,5356.0,58,78,Maintenance
+2025-07-12,Donatello,24,5304,5269.0,110,97,Changeover
+2025-07-12,Michelangelo,24,4998,4960.0,159,88,Changeover
+2025-07-13,Leonardo,24,5100,5094.0,49,77,Equipment Fault
+2025-07-13,Raphael,24,4896,4930.0,145,65,Material Shortage
+2025-07-13,Donatello,24,5304,5195.0,53,83,Quality Issue
+2025-07-13,Michelangelo,24,4998,5256.0,12,68,Quality Issue
+2025-07-14,Leonardo,24,5100,5422.0,56,91,Changeover
+2025-07-14,Raphael,24,4896,4830.0,107,80,Changeover
+2025-07-14,Donatello,24,5304,5178.0,114,84,Equipment Fault
+2025-07-14,Michelangelo,24,4998,4928.0,120,84,Quality Issue
+2025-07-15,Leonardo,24,5100,5740.0,23,93,Changeover
+2025-07-15,Raphael,24,4896,5370.0,78,85,Quality Issue
+2025-07-15,Donatello,24,5304,4963.0,155,95,Quality Issue
+2025-07-15,Michelangelo,24,4998,5181.0,86,77,Maintenance
+2025-07-16,Leonardo,24,5100,5973.0,37,76,Equipment Fault
+2025-07-16,Raphael,24,4896,5156.0,4,66,Changeover
+2025-07-16,Donatello,24,5304,5430.0,78,84,Material Shortage
+2025-07-16,Michelangelo,24,4998,5100.0,52,85,Equipment Fault
+2025-07-17,Leonardo,24,5100,5088.0,176,89,Maintenance
+2025-07-17,Raphael,24,4896,5300.0,78,90,Quality Issue
+2025-07-17,Donatello,24,5304,5345.0,12,77,Maintenance
+2025-07-17,Michelangelo,24,4998,5275.0,170,81,Maintenance
+2025-07-18,Leonardo,24,5100,5011.0,101,62,Changeover
+2025-07-18,Raphael,24,4896,4598.0,159,71,Changeover
+2025-07-18,Donatello,24,5304,4932.0,126,80,Maintenance
+2025-07-18,Michelangelo,24,4998,5080.0,91,79,Quality Issue
+2025-07-19,Leonardo,24,5100,5085.0,4,78,Material Shortage
+2025-07-19,Raphael,24,4896,5525.0,59,86,Equipment Fault
+2025-07-19,Donatello,24,5304,4944.0,49,78,Maintenance
+2025-07-19,Michelangelo,24,4998,4861.0,105,69,Quality Issue
+2025-07-20,Leonardo,24,5100,5585.0,67,71,Equipment Fault
+2025-07-20,Raphael,24,4896,5119.0,79,62,Equipment Fault
+2025-07-20,Donatello,24,5304,5211.0,110,77,Changeover
+2025-07-20,Michelangelo,24,4998,5793.0,1,74,Material Shortage
+2025-07-21,Leonardo,24,5100,5183.0,101,96,Maintenance
+2025-07-21,Raphael,24,4896,4801.0,124,66,Material Shortage
+2025-07-21,Donatello,24,5304,5284.0,43,80,Equipment Fault
+2025-07-21,Michelangelo,24,4998,4776.0,176,69,Maintenance
+2025-07-22,Leonardo,24,5100,5400.0,95,65,Maintenance
+2025-07-22,Raphael,24,4896,4584.0,151,56,Material Shortage
+2025-07-22,Donatello,24,5304,4428.0,158,65,Changeover
+2025-07-22,Michelangelo,24,4998,5105.0,91,73,Quality Issue
+2025-07-23,Leonardo,24,5100,4832.0,111,80,Equipment Fault
+2025-07-23,Raphael,24,4896,5579.0,42,97,Maintenance
+2025-07-23,Donatello,24,5304,5372.0,49,76,Maintenance
+2025-07-23,Michelangelo,24,4998,4838.0,119,57,Material Shortage
+2025-07-24,Leonardo,24,5100,5178.0,77,83,Material Shortage
+2025-07-24,Raphael,24,4896,4630.0,148,74,Quality Issue
+2025-07-24,Donatello,24,5304,4604.0,79,74,Quality Issue
+2025-07-24,Michelangelo,24,4998,5657.0,1,81,Changeover
+2025-07-25,Leonardo,24,5100,5682.0,26,90,Equipment Fault
+2025-07-25,Raphael,24,4896,4688.0,60,70,Equipment Fault
+2025-07-25,Donatello,24,5304,5309.0,28,94,Quality Issue
+2025-07-25,Michelangelo,24,4998,4895.0,179,81,Quality Issue
+2025-07-26,Leonardo,24,5100,5344.0,85,77,Maintenance
+2025-07-26,Raphael,24,4896,4657.0,142,65,Equipment Fault
+2025-07-26,Donatello,24,5304,4714.0,87,76,Changeover
+2025-07-26,Michelangelo,24,4998,5467.0,56,86,Material Shortage
+2025-07-27,Leonardo,24,5100,4725.0,124,62,Quality Issue
+2025-07-27,Raphael,24,4896,5276.0,78,91,Material Shortage
+2025-07-27,Donatello,24,5304,5541.0,99,81,Changeover
+2025-07-27,Michelangelo,24,4998,4654.0,126,58,Changeover
+2025-07-28,Leonardo,24,5100,5358.0,95,86,Equipment Fault
+2025-07-28,Raphael,24,4896,5126.0,110,80,Equipment Fault
+2025-07-28,Donatello,24,5304,5198.0,69,79,Changeover
+2025-07-28,Michelangelo,24,4998,5632.0,0,77,No Downtime
+2025-07-29,Leonardo,24,5100,4846.0,109,87,Equipment Fault
+2025-07-29,Raphael,24,4896,4854.0,128,66,Maintenance
+2025-07-29,Donatello,24,5304,5473.0,12,79,Changeover
+2025-07-29,Michelangelo,24,4998,5168.0,98,88,Maintenance
+2025-07-30,Leonardo,24,5100,4929.0,168,86,Equipment Fault
+2025-07-30,Raphael,24,4896,5190.0,27,88,Equipment Fault
+2025-07-30,Donatello,24,5304,5243.0,113,76,Material Shortage
+2025-07-30,Michelangelo,24,4998,5099.0,127,72,Changeover
+2025-07-31,Leonardo,24,5100,5204.0,132,80,Changeover
+2025-07-31,Raphael,24,4896,4598.0,98,68,Quality Issue
+2025-07-31,Donatello,24,5304,4871.0,29,87,Changeover
+2025-07-31,Michelangelo,24,4998,5029.0,20,62,Changeover
+2025-08-01,Leonardo,24,5100,5301.0,7,80,Maintenance
+2025-08-01,Raphael,24,4896,4981.0,144,90,Maintenance
+2025-08-01,Donatello,24,5304,5217.0,142,90,Maintenance
+2025-08-01,Michelangelo,24,4998,4954.0,155,74,Equipment Fault
+2025-08-02,Leonardo,24,5100,4995.0,160,73,Quality Issue
+2025-08-02,Raphael,24,4896,4994.0,80,79,Maintenance
+2025-08-02,Donatello,24,5304,5623.0,8,85,Material Shortage
+2025-08-02,Michelangelo,24,4998,5156.0,138,86,Maintenance
+2025-08-03,Leonardo,24,5100,5570.0,20,79,Equipment Fault
+2025-08-03,Raphael,24,4896,4721.0,87,80,Quality Issue
+2025-08-03,Donatello,24,5304,5598.0,47,103,Maintenance
+2025-08-03,Michelangelo,24,4998,5619.0,8,80,Equipment Fault
+2025-08-04,Leonardo,24,5100,4814.0,178,70,Maintenance
+2025-08-04,Raphael,24,4896,4747.0,39,73,Equipment Fault
+2025-08-04,Donatello,24,5304,4900.0,64,81,Quality Issue
+2025-08-04,Michelangelo,24,4998,5194.0,118,94,Equipment Fault
+2025-08-05,Leonardo,24,5100,5764.0,44,90,Maintenance
+2025-08-05,Raphael,24,4896,5383.0,50,71,Maintenance
+2025-08-05,Donatello,24,5304,4668.0,102,79,Equipment Fault
+2025-08-05,Michelangelo,24,4998,4907.0,148,62,Equipment Fault
+2025-08-06,Leonardo,24,5100,5417.0,119,86,Material Shortage
+2025-08-06,Raphael,24,4896,5141.0,31,72,Maintenance
+2025-08-06,Donatello,24,5304,4669.0,138,76,Equipment Fault
+2025-08-06,Michelangelo,24,4998,5517.0,53,82,Maintenance
+2025-08-07,Leonardo,24,5100,5055.0,160,74,Maintenance
+2025-08-07,Raphael,24,4896,5109.0,75,60,Material Shortage
+2025-08-07,Donatello,24,5304,5393.0,70,84,Quality Issue
+2025-08-07,Michelangelo,24,4998,5346.0,43,71,Maintenance
+2025-08-08,Leonardo,24,5100,5150.0,152,75,Changeover
+2025-08-08,Raphael,24,4896,4882.0,110,74,Changeover
+2025-08-08,Donatello,24,5304,5190.0,53,81,Equipment Fault
+2025-08-08,Michelangelo,24,4998,5183.0,50,88,Material Shortage
+2025-08-09,Leonardo,24,5100,5781.0,137,104,Material Shortage
+2025-08-09,Raphael,24,4896,5255.0,17,70,Material Shortage
+2025-08-09,Donatello,24,5304,5263.0,112,83,Equipment Fault
+2025-08-09,Michelangelo,24,4998,5257.0,16,79,Material Shortage
+2025-08-10,Leonardo,24,5100,5714.0,6,83,Equipment Fault
+2025-08-10,Raphael,24,4896,5315.0,77,79,Quality Issue
+2025-08-10,Donatello,24,5304,5120.0,119,78,Material Shortage
+2025-08-10,Michelangelo,24,4998,5580.0,59,87,Equipment Fault
+2025-08-11,Leonardo,24,5100,4954.0,102,75,Material Shortage
+2025-08-11,Raphael,24,4896,5016.0,93,97,Quality Issue
+2025-08-11,Donatello,24,5304,5079.0,102,91,Changeover
+2025-08-11,Michelangelo,24,4998,4664.0,128,62,Maintenance
+2025-08-12,Leonardo,24,5100,5191.0,132,87,Quality Issue
+2025-08-12,Raphael,24,4896,4796.0,176,84,Equipment Fault
+2025-08-12,Donatello,24,5304,5235.0,2,72,Maintenance
+2025-08-12,Michelangelo,24,4998,5576.0,16,88,Equipment Fault
+2025-08-13,Leonardo,24,5100,4761.0,134,77,Quality Issue
+2025-08-13,Raphael,24,4896,4530.0,92,70,Changeover
+2025-08-13,Donatello,24,5304,5639.0,2,83,Material Shortage
+2025-08-13,Michelangelo,24,4998,5035.0,167,83,Changeover
+2025-08-14,Leonardo,24,5100,5697.0,40,103,Maintenance
+2025-08-14,Raphael,24,4896,4770.0,60,80,Equipment Fault
+2025-08-14,Donatello,24,5304,5333.0,90,70,Quality Issue
+2025-08-14,Michelangelo,24,4998,4841.0,127,71,Quality Issue
+2025-08-15,Leonardo,24,5100,4890.0,124,72,Equipment Fault
+2025-08-15,Raphael,24,4896,4511.0,167,69,Equipment Fault
+2025-08-15,Donatello,24,5304,5438.0,1,89,Material Shortage
+2025-08-15,Michelangelo,24,4998,5534.0,4,84,Equipment Fault
+2025-08-16,Leonardo,24,5100,5459.0,91,75,Changeover
+2025-08-16,Raphael,24,4896,5193.0,32,93,Quality Issue
+2025-08-16,Donatello,24,5304,4822.0,169,64,Maintenance
+2025-08-16,Michelangelo,24,4998,5298.0,102,84,Maintenance
+2025-08-17,Leonardo,24,5100,5843.0,14,81,Quality Issue
+2025-08-17,Raphael,24,4896,4990.0,50,77,Maintenance
+2025-08-17,Donatello,24,5304,4516.0,145,72,Maintenance
+2025-08-17,Michelangelo,24,4998,4789.0,169,80,Equipment Fault
+2025-08-18,Leonardo,24,5100,6011.0,14,78,Quality Issue
+2025-08-18,Raphael,24,4896,4964.0,79,92,Quality Issue
+2025-08-18,Donatello,24,5304,5340.0,67,83,Equipment Fault
+2025-08-18,Michelangelo,24,4998,5211.0,132,81,Quality Issue
+2025-08-19,Leonardo,24,5100,5392.0,153,74,Equipment Fault
+2025-08-19,Raphael,24,4896,5275.0,70,81,Equipment Fault
+2025-08-19,Donatello,24,5304,5599.0,2,82,Maintenance
+2025-08-19,Michelangelo,24,4998,4957.0,85,75,Material Shortage
+2025-08-20,Leonardo,24,5100,5163.0,0,85,No Downtime
+2025-08-20,Raphael,24,4896,4887.0,46,74,Quality Issue
+2025-08-20,Donatello,24,5304,5007.0,105,61,Changeover
+2025-08-20,Michelangelo,24,4998,4717.0,180,72,Equipment Fault
+2025-08-21,Leonardo,24,5100,5520.0,94,81,Material Shortage
+2025-08-21,Raphael,24,4896,4837.0,165,66,Quality Issue
+2025-08-21,Donatello,24,5304,5237.0,87,81,Changeover
+2025-08-21,Michelangelo,24,4998,5145.0,93,80,Maintenance
+2025-08-22,Leonardo,24,5100,5041.0,132,63,Equipment Fault
+2025-08-22,Raphael,24,4896,4661.0,146,57,Material Shortage
+2025-08-22,Donatello,24,5304,4915.0,147,80,Material Shortage
+2025-08-22,Michelangelo,24,4998,4865.0,156,81,Maintenance
+2025-08-23,Leonardo,24,5100,5627.0,156,72,Equipment Fault
+2025-08-23,Raphael,24,4896,4862.0,156,63,Equipment Fault
+2025-08-23,Donatello,24,5304,4693.0,118,58,Material Shortage
+2025-08-23,Michelangelo,24,4998,5636.0,96,87,Quality Issue
+2025-08-24,Leonardo,24,5100,6247.0,52,95,Material Shortage
+2025-08-24,Raphael,24,4896,5013.0,117,72,Material Shortage
+2025-08-24,Donatello,24,5304,4942.0,150,79,Quality Issue
+2025-08-24,Michelangelo,24,4998,5407.0,32,83,Changeover
+2025-08-25,Leonardo,24,5100,5658.0,60,85,Changeover
+2025-08-25,Raphael,24,4896,4263.0,173,61,Material Shortage
+2025-08-25,Donatello,24,5304,5263.0,61,87,Changeover
+2025-08-25,Michelangelo,24,4998,5415.0,57,92,Material Shortage
+2025-08-26,Leonardo,24,5100,5331.0,113,66,Changeover
+2025-08-26,Raphael,24,4896,4742.0,172,76,Changeover
+2025-08-26,Donatello,24,5304,4794.0,118,69,Changeover
+2025-08-26,Michelangelo,24,4998,5234.0,25,69,Quality Issue
+2025-08-27,Leonardo,24,5100,5395.0,1,79,Maintenance
+2025-08-27,Raphael,24,4896,4707.0,67,81,Changeover
+2025-08-27,Donatello,24,5304,4538.0,152,67,Equipment Fault
+2025-08-27,Michelangelo,24,4998,5953.0,58,97,Material Shortage
+2025-08-28,Leonardo,24,5100,4849.0,116,85,Quality Issue
+2025-08-28,Raphael,24,4896,4710.0,129,68,Changeover
+2025-08-28,Donatello,24,5304,4864.0,144,66,Maintenance
+2025-08-28,Michelangelo,24,4998,5531.0,27,82,Changeover
+2025-08-29,Leonardo,24,5100,4655.0,174,72,Maintenance
+2025-08-29,Raphael,24,4896,4967.0,15,91,Material Shortage
+2025-08-29,Donatello,24,5304,5311.0,126,80,Maintenance
+2025-08-29,Michelangelo,24,4998,4993.0,119,72,Changeover
+2025-08-30,Leonardo,24,5100,5557.0,118,82,Equipment Fault
+2025-08-30,Raphael,24,4896,4591.0,56,74,Material Shortage
+2025-08-30,Donatello,24,5304,5629.0,121,88,Quality Issue
+2025-08-30,Michelangelo,24,4998,4893.0,167,74,Changeover
+2025-08-31,Leonardo,24,5100,5616.0,57,105,Material Shortage
+2025-08-31,Raphael,24,4896,4546.0,153,83,Quality Issue
+2025-08-31,Donatello,24,5304,4715.0,136,63,Equipment Fault
+2025-08-31,Michelangelo,24,4998,5479.0,29,81,Quality Issue
+2025-09-01,Leonardo,24,5100,5617.0,72,89,Maintenance
+2025-09-01,Raphael,24,4896,4806.0,117,70,Quality Issue
+2025-09-01,Donatello,24,5304,5495.0,30,85,Quality Issue
+2025-09-01,Michelangelo,24,4998,5349.0,66,74,Changeover
+2025-09-02,Leonardo,24,5100,5485.0,121,84,Changeover
+2025-09-02,Raphael,24,4896,5413.0,32,80,Changeover
+2025-09-02,Donatello,24,5304,5493.0,79,79,Maintenance
+2025-09-02,Michelangelo,24,4998,5057.0,101,78,Equipment Fault
+2025-09-03,Leonardo,24,5100,5103.0,57,90,Maintenance
+2025-09-03,Raphael,24,4896,4875.0,48,89,Material Shortage
+2025-09-03,Donatello,24,5304,5133.0,107,63,Changeover
+2025-09-03,Michelangelo,24,4998,4735.0,160,67,Maintenance
+2025-09-04,Leonardo,24,5100,5627.0,25,77,Material Shortage
+2025-09-04,Raphael,24,4896,4603.0,92,73,Equipment Fault
+2025-09-04,Donatello,24,5304,4957.0,144,84,Equipment Fault
+2025-09-04,Michelangelo,24,4998,5614.0,6,92,Quality Issue
+2025-09-05,Leonardo,24,5100,5583.0,88,88,Quality Issue
+2025-09-05,Raphael,24,4896,4918.0,97,83,Quality Issue
+2025-09-05,Donatello,24,5304,5138.0,120,91,Maintenance
+2025-09-05,Michelangelo,24,4998,5142.0,94,84,Material Shortage
+2025-09-06,Leonardo,24,5100,4951.0,179,73,Changeover
+2025-09-06,Raphael,24,4896,4823.0,73,80,Maintenance
+2025-09-06,Donatello,24,5304,5481.0,62,84,Changeover
+2025-09-06,Michelangelo,24,4998,4896.0,110,74,Changeover
+2025-09-07,Leonardo,24,5100,5577.0,175,86,Material Shortage
+2025-09-07,Raphael,24,4896,4480.0,146,59,Material Shortage
+2025-09-07,Donatello,24,5304,5001.0,180,75,Maintenance
+2025-09-07,Michelangelo,24,4998,5293.0,99,56,Quality Issue
+2025-09-08,Leonardo,24,5100,4974.0,161,83,Quality Issue
+2025-09-08,Raphael,24,4896,5567.0,18,88,Quality Issue
+2025-09-08,Donatello,24,5304,5261.0,97,89,Changeover
+2025-09-08,Michelangelo,24,4998,5032.0,81,70,Maintenance
+2025-09-09,Leonardo,24,5100,5186.0,61,73,Changeover
+2025-09-09,Raphael,24,4896,5175.0,12,71,Maintenance
+2025-09-09,Donatello,24,5304,4808.0,129,63,Quality Issue
+2025-09-09,Michelangelo,24,4998,4840.0,109,62,Maintenance
+2025-09-10,Leonardo,24,5100,5146.0,71,76,Material Shortage
+2025-09-10,Raphael,24,4896,5615.0,139,95,Equipment Fault
+2025-09-10,Donatello,24,5304,5691.0,83,80,Equipment Fault
+2025-09-10,Michelangelo,24,4998,5072.0,92,70,Maintenance
+2025-09-11,Leonardo,24,5100,5317.0,49,77,Material Shortage
+2025-09-11,Raphael,24,4896,5414.0,61,83,Equipment Fault
+2025-09-11,Donatello,24,5304,4767.0,101,66,Quality Issue
+2025-09-11,Michelangelo,24,4998,5146.0,84,73,Equipment Fault
+2025-09-12,Leonardo,24,5100,5011.0,168,75,Quality Issue
+2025-09-12,Raphael,24,4896,4990.0,124,76,Maintenance
+2025-09-12,Donatello,24,5304,4883.0,126,68,Maintenance
+2025-09-12,Michelangelo,24,4998,4411.0,156,65,Equipment Fault
+2025-09-13,Leonardo,24,5100,4653.0,175,65,Quality Issue
+2025-09-13,Raphael,24,4896,5397.0,1,71,Changeover
+2025-09-13,Donatello,24,5304,5315.0,180,72,Equipment Fault
+2025-09-13,Michelangelo,24,4998,5532.0,39,75,Equipment Fault
+2025-09-14,Leonardo,24,5100,5407.0,93,85,Changeover
+2025-09-14,Raphael,24,4896,4838.0,146,82,Quality Issue
+2025-09-14,Donatello,24,5304,5592.0,36,79,Equipment Fault
+2025-09-14,Michelangelo,24,4998,5452.0,22,76,Maintenance
+2025-09-15,Leonardo,24,5100,5882.0,50,105,Material Shortage
+2025-09-15,Raphael,24,4896,5755.0,0,85,No Downtime
+2025-09-15,Donatello,24,5304,5662.0,164,83,Equipment Fault
+2025-09-15,Michelangelo,24,4998,5255.0,99,69,Maintenance
+2025-09-16,Leonardo,24,5100,5677.0,68,73,Equipment Fault
+2025-09-16,Raphael,24,4896,4512.0,152,69,Material Shortage
+2025-09-16,Donatello,24,5304,5077.0,122,69,Changeover
+2025-09-16,Michelangelo,24,4998,5657.0,12,86,Material Shortage
+2025-09-17,Leonardo,24,5100,4992.0,123,78,Maintenance
+2025-09-17,Raphael,24,4896,4858.0,102,61,Material Shortage
+2025-09-17,Donatello,24,5304,5117.0,43,78,Material Shortage
+2025-09-17,Michelangelo,24,4998,5329.0,125,78,Equipment Fault
+2025-09-18,Leonardo,24,5100,5317.0,168,84,Equipment Fault
+2025-09-18,Raphael,24,4896,5072.0,119,68,Equipment Fault
+2025-09-18,Donatello,24,5304,5085.0,129,72,Quality Issue
+2025-09-18,Michelangelo,24,4998,4896.0,78,65,Changeover
+2025-09-19,Leonardo,24,5100,5501.0,77,67,Equipment Fault
+2025-09-19,Raphael,24,4896,4590.0,130,70,Maintenance
+2025-09-19,Donatello,24,5304,5021.0,92,69,Material Shortage
+2025-09-19,Michelangelo,24,4998,4719.0,165,65,Equipment Fault
+2025-09-20,Leonardo,24,5100,5392.0,47,84,Quality Issue
+2025-09-20,Raphael,24,4896,5275.0,93,85,Quality Issue
+2025-09-20,Donatello,24,5304,4746.0,153,76,Maintenance
+2025-09-20,Michelangelo,24,4998,4879.0,140,78,Equipment Fault
+2025-09-21,Leonardo,24,5100,5311.0,99,56,Maintenance
+2025-09-21,Raphael,24,4896,5179.0,166,68,Material Shortage
+2025-09-21,Donatello,24,5304,5345.0,41,87,Quality Issue
+2025-09-21,Michelangelo,24,4998,5490.0,27,74,Maintenance
+2025-09-22,Leonardo,24,5100,5345.0,52,74,Maintenance
+2025-09-22,Raphael,24,4896,4914.0,55,81,Maintenance
+2025-09-22,Donatello,24,5304,4864.0,102,68,Equipment Fault
+2025-09-22,Michelangelo,24,4998,5563.0,24,95,Equipment Fault
+2025-09-23,Leonardo,24,5100,4858.0,135,83,Material Shortage
+2025-09-23,Raphael,24,4896,5058.0,104,83,Changeover
+2025-09-23,Donatello,24,5304,5312.0,49,87,Equipment Fault
+2025-09-23,Michelangelo,24,4998,5183.0,56,66,Maintenance
+2025-09-24,Leonardo,24,5100,4976.0,23,61,Quality Issue
+2025-09-24,Raphael,24,4896,4761.0,152,64,Quality Issue
+2025-09-24,Donatello,24,5304,5218.0,127,85,Changeover
+2025-09-24,Michelangelo,24,4998,5440.0,149,84,Material Shortage
+2025-09-25,Leonardo,24,5100,5119.0,107,73,Material Shortage
+2025-09-25,Raphael,24,4896,4789.0,29,66,Maintenance
+2025-09-25,Donatello,24,5304,4808.0,76,67,Maintenance
+2025-09-25,Michelangelo,24,4998,4931.0,175,80,Maintenance
+2025-09-26,Leonardo,24,5100,5056.0,138,78,Changeover
+2025-09-26,Raphael,24,4896,4833.0,52,74,Changeover
+2025-09-26,Donatello,24,5304,5448.0,16,85,Changeover
+2025-09-26,Michelangelo,24,4998,4677.0,139,68,Changeover
+2025-09-27,Leonardo,24,5100,5531.0,143,87,Equipment Fault
+2025-09-27,Raphael,24,4896,4893.0,74,75,Changeover
+2025-09-27,Donatello,24,5304,5534.0,41,80,Quality Issue
+2025-09-27,Michelangelo,24,4998,5089.0,54,72,Changeover
+2025-09-28,Leonardo,24,5100,5356.0,173,79,Material Shortage
+2025-09-28,Raphael,24,4896,4829.0,139,72,Maintenance
+2025-09-28,Donatello,24,5304,4887.0,155,66,Changeover
+2025-09-28,Michelangelo,24,4998,5291.0,87,89,Material Shortage
+2025-09-29,Leonardo,24,5100,5797.0,33,95,Maintenance
+2025-09-29,Raphael,24,4896,5369.0,5,82,Material Shortage
+2025-09-29,Donatello,24,5304,5456.0,39,71,Equipment Fault
+2025-09-29,Michelangelo,24,4998,5483.0,12,84,Quality Issue
+2025-09-30,Leonardo,24,5100,6110.0,66,94,Changeover
+2025-09-30,Raphael,24,4896,4693.0,127,65,Maintenance
+2025-09-30,Donatello,24,5304,5078.0,177,72,Changeover
+2025-09-30,Michelangelo,24,4998,4926.0,136,71,Equipment Fault
+2025-10-01,Leonardo,24,5100,4907.0,152,68,Maintenance
+2025-10-01,Raphael,24,4896,4999.0,34,75,Changeover
+2025-10-01,Donatello,24,5304,4927.0,175,65,Equipment Fault
+2025-10-01,Michelangelo,24,4998,4794.0,132,72,Changeover
+2025-10-02,Leonardo,24,5100,5301.0,2,76,Quality Issue
+2025-10-02,Raphael,24,4896,4709.0,71,60,Material Shortage
+2025-10-02,Donatello,24,5304,5590.0,27,88,Maintenance
+2025-10-02,Michelangelo,24,4998,4887.0,156,62,Changeover
+2025-10-03,Leonardo,24,5100,5491.0,116,100,Maintenance
+2025-10-03,Raphael,24,4896,4889.0,92,67,Changeover
+2025-10-03,Donatello,24,5304,5021.0,50,77,Changeover
+2025-10-03,Michelangelo,24,4998,4958.0,153,82,Equipment Fault
+2025-10-04,Leonardo,24,5100,5370.0,96,76,Equipment Fault
+2025-10-04,Raphael,24,4896,5351.0,49,82,Equipment Fault
+2025-10-04,Donatello,24,5304,5112.0,99,89,Equipment Fault
+2025-10-04,Michelangelo,24,4998,5470.0,36,84,Maintenance
+2025-10-05,Leonardo,24,5100,4848.0,153,81,Equipment Fault
+2025-10-05,Raphael,24,4896,4321.0,83,50,Quality Issue
+2025-10-05,Donatello,24,5304,5684.0,20,79,Quality Issue
+2025-10-05,Michelangelo,24,4998,5552.0,19,95,Equipment Fault
+2025-10-06,Leonardo,24,5100,5512.0,79,92,Maintenance
+2025-10-06,Raphael,24,4896,5075.0,104,84,Changeover
+2025-10-06,Donatello,24,5304,5023.0,155,77,Changeover
+2025-10-06,Michelangelo,24,4998,5383.0,50,69,Material Shortage
+2025-10-07,Leonardo,24,5100,5305.0,129,81,Quality Issue
+2025-10-07,Raphael,24,4896,4918.0,170,76,Changeover
+2025-10-07,Donatello,24,5304,4869.0,132,86,Changeover
+2025-10-07,Michelangelo,24,4998,5573.0,44,88,Material Shortage
+2025-10-08,Leonardo,24,5100,5663.0,42,104,Material Shortage
+2025-10-08,Raphael,24,4896,4527.0,95,76,Maintenance
+2025-10-08,Donatello,24,5304,5291.0,152,89,Material Shortage
+2025-10-08,Michelangelo,24,4998,5525.0,53,71,Quality Issue
+2025-10-09,Leonardo,24,5100,5284.0,153,91,Maintenance
+2025-10-09,Raphael,24,4896,5212.0,62,66,Equipment Fault
+2025-10-09,Donatello,24,5304,5141.0,174,75,Material Shortage
+2025-10-09,Michelangelo,24,4998,5130.0,110,72,Changeover
+2025-10-10,Leonardo,24,5100,4824.0,22,72,Quality Issue
+2025-10-10,Raphael,24,4896,5060.0,62,71,Material Shortage
+2025-10-10,Donatello,24,5304,5586.0,3,90,Changeover
+2025-10-10,Michelangelo,24,4998,5186.0,40,81,Maintenance
+2025-10-11,Leonardo,24,5100,5176.0,71,75,Material Shortage
+2025-10-11,Raphael,24,4896,4438.0,157,67,Material Shortage
+2025-10-11,Donatello,24,5304,5184.0,38,96,Maintenance
+2025-10-11,Michelangelo,24,4998,5140.0,98,86,Changeover
+2025-10-12,Leonardo,24,5100,5065.0,97,71,Quality Issue
+2025-10-12,Raphael,24,4896,4752.0,119,82,Maintenance
+2025-10-12,Donatello,24,5304,5499.0,3,78,Equipment Fault
+2025-10-12,Michelangelo,24,4998,4797.0,80,70,Quality Issue
+2025-10-13,Leonardo,24,5100,5977.0,99,106,Quality Issue
+2025-10-13,Raphael,24,4896,4896.0,55,78,Quality Issue
+2025-10-13,Donatello,24,5304,5550.0,24,79,Maintenance
+2025-10-13,Michelangelo,24,4998,5389.0,123,87,Changeover
+2025-10-14,Leonardo,24,5100,4714.0,180,82,Changeover
+2025-10-14,Raphael,24,4896,5016.0,33,80,Changeover
+2025-10-14,Donatello,24,5304,4935.0,57,77,Quality Issue
+2025-10-14,Michelangelo,24,4998,5054.0,83,79,Quality Issue
+2025-10-15,Leonardo,24,5100,5366.0,32,81,Material Shortage
+2025-10-15,Raphael,24,4896,5134.0,93,74,Equipment Fault
+2025-10-15,Donatello,24,5304,5193.0,130,75,Equipment Fault
+2025-10-15,Michelangelo,24,4998,5331.0,90,85,Quality Issue
+2025-10-16,Leonardo,24,5100,5243.0,151,70,Quality Issue
+2025-10-16,Raphael,24,4896,5030.0,32,79,Equipment Fault
+2025-10-16,Donatello,24,5304,5098.0,122,75,Maintenance
+2025-10-16,Michelangelo,24,4998,4731.0,149,53,Maintenance
+2025-10-17,Leonardo,24,5100,5533.0,117,90,Maintenance
+2025-10-17,Raphael,24,4896,5202.0,49,75,Changeover
+2025-10-17,Donatello,24,5304,5534.0,135,85,Material Shortage
+2025-10-17,Michelangelo,24,4998,5214.0,140,82,Material Shortage
+2025-10-18,Leonardo,24,5100,5231.0,111,80,Material Shortage
+2025-10-18,Raphael,24,4896,5235.0,4,77,Changeover
+2025-10-18,Donatello,24,5304,5443.0,72,76,Changeover
+2025-10-18,Michelangelo,24,4998,4979.0,43,71,Equipment Fault
+2025-10-19,Leonardo,24,5100,6252.0,58,88,Equipment Fault
+2025-10-19,Raphael,24,4896,5346.0,70,77,Maintenance
+2025-10-19,Donatello,24,5304,4999.0,23,77,Material Shortage
+2025-10-19,Michelangelo,24,4998,4881.0,153,72,Quality Issue
+2025-10-20,Leonardo,24,5100,5165.0,112,87,Quality Issue
+2025-10-20,Raphael,24,4896,4784.0,160,56,Changeover
+2025-10-20,Donatello,24,5304,4811.0,179,66,Equipment Fault
+2025-10-20,Michelangelo,24,4998,4689.0,103,67,Equipment Fault
+2025-10-21,Leonardo,24,5100,5996.0,7,86,Material Shortage
+2025-10-21,Raphael,24,4896,5255.0,70,87,Material Shortage
+2025-10-21,Donatello,24,5304,4988.0,131,83,Changeover
+2025-10-21,Michelangelo,24,4998,4984.0,49,78,Equipment Fault
+2025-10-22,Leonardo,24,5100,5425.0,65,79,Quality Issue
+2025-10-22,Raphael,24,4896,5156.0,51,77,Material Shortage
+2025-10-22,Donatello,24,5304,4956.0,177,87,Material Shortage
+2025-10-22,Michelangelo,24,4998,4919.0,114,82,Equipment Fault
+2025-10-23,Leonardo,24,5100,5298.0,85,83,Quality Issue
+2025-10-23,Raphael,24,4896,4520.0,141,70,Material Shortage
+2025-10-23,Donatello,24,5304,4671.0,78,70,Maintenance
+2025-10-23,Michelangelo,24,4998,5032.0,155,73,Maintenance
+2025-10-24,Leonardo,24,5100,4991.0,103,69,Maintenance
+2025-10-24,Raphael,24,4896,5369.0,44,71,Equipment Fault
+2025-10-24,Donatello,24,5304,5017.0,103,71,Quality Issue
+2025-10-24,Michelangelo,24,4998,4645.0,113,74,Quality Issue
+2025-10-25,Leonardo,24,5100,5164.0,92,79,Quality Issue
+2025-10-25,Raphael,24,4896,5335.0,37,84,Maintenance
+2025-10-25,Donatello,24,5304,4847.0,109,60,Material Shortage
+2025-10-25,Michelangelo,24,4998,5136.0,114,79,Material Shortage
+2025-10-26,Leonardo,24,5100,5353.0,57,88,Material Shortage
+2025-10-26,Raphael,24,4896,5287.0,40,76,Material Shortage
+2025-10-26,Donatello,24,5304,5145.0,47,72,Material Shortage
+2025-10-26,Michelangelo,24,4998,4910.0,138,81,Changeover
+2025-10-27,Leonardo,24,5100,4878.0,110,76,Equipment Fault
+2025-10-27,Raphael,24,4896,4735.0,96,59,Equipment Fault
+2025-10-27,Donatello,24,5304,5235.0,88,61,Quality Issue
+2025-10-27,Michelangelo,24,4998,5159.0,108,71,Quality Issue
+2025-10-28,Leonardo,24,5100,5136.0,77,78,Quality Issue
+2025-10-28,Raphael,24,4896,4889.0,58,67,Maintenance
+2025-10-28,Donatello,24,5304,5598.0,55,60,Material Shortage
+2025-10-28,Michelangelo,24,4998,5088.0,111,82,Equipment Fault
+2025-10-29,Leonardo,24,5100,5775.0,39,94,Maintenance
+2025-10-29,Raphael,24,4896,4832.0,27,67,Changeover
+2025-10-29,Donatello,24,5304,5189.0,174,77,Maintenance
+2025-10-29,Michelangelo,24,4998,5173.0,28,69,Material Shortage
+2025-10-30,Leonardo,24,5100,5131.0,99,75,Equipment Fault
+2025-10-30,Raphael,24,4896,5214.0,49,85,Material Shortage
+2025-10-30,Donatello,24,5304,5303.0,38,74,Changeover
+2025-10-30,Michelangelo,24,4998,4977.0,166,84,Material Shortage
+2025-10-31,Leonardo,24,5100,5183.0,74,77,Material Shortage
+2025-10-31,Raphael,24,4896,5356.0,62,92,Quality Issue
+2025-10-31,Donatello,24,5304,5584.0,19,79,Maintenance
+2025-10-31,Michelangelo,24,4998,5451.0,63,68,Maintenance
+2025-11-01,Leonardo,24,5100,5680.0,14,83,Changeover
+2025-11-01,Raphael,24,4896,4943.0,74,75,Material Shortage
+2025-11-01,Donatello,24,5304,5158.0,151,67,Quality Issue
+2025-11-01,Michelangelo,24,4998,5341.0,62,90,Equipment Fault
+2025-11-02,Leonardo,24,5100,5185.0,148,89,Equipment Fault
+2025-11-02,Raphael,24,4896,4709.0,52,61,Maintenance
+2025-11-02,Donatello,24,5304,5277.0,32,73,Material Shortage
+2025-11-02,Michelangelo,24,4998,4884.0,108,76,Quality Issue
+2025-11-03,Leonardo,24,5100,5636.0,46,78,Material Shortage
+2025-11-03,Raphael,24,4896,4524.0,100,73,Material Shortage
+2025-11-03,Donatello,24,5304,4682.0,119,53,Equipment Fault
+2025-11-03,Michelangelo,24,4998,5472.0,39,80,Material Shortage
+2025-11-04,Leonardo,24,5100,5134.0,61,67,Material Shortage
+2025-11-04,Raphael,24,4896,4999.0,152,72,Material Shortage
+2025-11-04,Donatello,24,5304,4724.0,14,69,Changeover
+2025-11-04,Michelangelo,24,4998,5190.0,162,82,Material Shortage
+2025-11-05,Leonardo,24,5100,5723.0,64,79,Equipment Fault
+2025-11-05,Raphael,24,4896,5001.0,0,73,No Downtime
+2025-11-05,Donatello,24,5304,4613.0,110,69,Equipment Fault
+2025-11-05,Michelangelo,24,4998,5308.0,117,91,Equipment Fault
+2025-11-06,Leonardo,24,5100,5453.0,134,87,Changeover
+2025-11-06,Raphael,24,4896,5180.0,31,88,Quality Issue
+2025-11-06,Donatello,24,5304,5537.0,44,98,Quality Issue
+2025-11-06,Michelangelo,24,4998,4988.0,121,57,Maintenance
+2025-11-07,Leonardo,24,5100,4995.0,134,68,Equipment Fault
+2025-11-07,Raphael,24,4896,4882.0,110,72,Changeover
+2025-11-07,Donatello,24,5304,5369.0,37,83,Equipment Fault
+2025-11-07,Michelangelo,24,4998,4898.0,98,78,Changeover
+2025-11-08,Leonardo,24,5100,5173.0,178,78,Maintenance
+2025-11-08,Raphael,24,4896,5073.0,9,69,Quality Issue
+2025-11-08,Donatello,24,5304,5088.0,137,83,Changeover
+2025-11-08,Michelangelo,24,4998,5022.0,164,82,Changeover
+2025-11-09,Leonardo,24,5100,5094.0,89,77,Material Shortage
+2025-11-09,Raphael,24,4896,5653.0,18,95,Quality Issue
+2025-11-09,Donatello,24,5304,5234.0,9,73,Material Shortage
+2025-11-09,Michelangelo,24,4998,5455.0,0,87,No Downtime
+2025-11-10,Leonardo,24,5100,5160.0,137,81,Changeover
+2025-11-10,Raphael,24,4896,4970.0,128,64,Maintenance
+2025-11-10,Donatello,24,5304,4978.0,176,75,Material Shortage
+2025-11-10,Michelangelo,24,4998,5236.0,53,64,Quality Issue
+2025-11-11,Leonardo,24,5100,5435.0,99,94,Maintenance
+2025-11-11,Raphael,24,4896,5254.0,18,87,Equipment Fault
+2025-11-11,Donatello,24,5304,4739.0,106,77,Maintenance
+2025-11-11,Michelangelo,24,4998,5022.0,158,67,Maintenance
+2025-11-12,Leonardo,24,5100,4979.0,151,71,Material Shortage
+2025-11-12,Raphael,24,4896,5085.0,66,76,Equipment Fault
+2025-11-12,Donatello,24,5304,4713.0,118,52,Equipment Fault
+2025-11-12,Michelangelo,24,4998,4932.0,158,68,Maintenance
+2025-11-13,Leonardo,24,5100,4997.0,137,78,Material Shortage
+2025-11-13,Raphael,24,4896,4704.0,173,61,Equipment Fault
+2025-11-13,Donatello,24,5304,4861.0,91,72,Maintenance
+2025-11-13,Michelangelo,24,4998,5290.0,110,85,Maintenance
+2025-11-14,Leonardo,24,5100,6064.0,51,97,Equipment Fault
+2025-11-14,Raphael,24,4896,4964.0,179,83,Maintenance
+2025-11-14,Donatello,24,5304,6029.0,65,91,Maintenance
+2025-11-14,Michelangelo,24,4998,5247.0,114,80,Equipment Fault
+2025-11-15,Leonardo,24,5100,5211.0,51,89,Changeover
+2025-11-15,Raphael,24,4896,4956.0,115,81,Equipment Fault
+2025-11-15,Donatello,24,5304,5170.0,89,91,Material Shortage
+2025-11-15,Michelangelo,24,4998,5410.0,15,76,Changeover
+2025-11-16,Leonardo,24,5100,5194.0,45,76,Quality Issue
+2025-11-16,Raphael,24,4896,4344.0,166,70,Material Shortage
+2025-11-16,Donatello,24,5304,5312.0,73,91,Material Shortage
+2025-11-16,Michelangelo,24,4998,5093.0,64,65,Changeover
+2025-11-17,Leonardo,24,5100,5350.0,128,71,Quality Issue
+2025-11-17,Raphael,24,4896,5245.0,105,76,Maintenance
+2025-11-17,Donatello,24,5304,5176.0,86,70,Changeover
+2025-11-17,Michelangelo,24,4998,5394.0,165,90,Material Shortage
+2025-11-18,Leonardo,24,5100,5776.0,5,70,Equipment Fault
+2025-11-18,Raphael,24,4896,5474.0,13,83,Changeover
+2025-11-18,Donatello,24,5304,5753.0,7,75,Quality Issue
+2025-11-18,Michelangelo,24,4998,4898.0,149,76,Equipment Fault
+2025-11-19,Leonardo,24,5100,5488.0,106,84,Equipment Fault
+2025-11-19,Raphael,24,4896,4804.0,150,72,Quality Issue
+2025-11-19,Donatello,24,5304,5355.0,72,70,Material Shortage
+2025-11-19,Michelangelo,24,4998,4820.0,82,79,Maintenance
+2025-11-20,Leonardo,24,5100,5490.0,111,81,Changeover
+2025-11-20,Raphael,24,4896,5175.0,74,86,Maintenance
+2025-11-20,Donatello,24,5304,5946.0,21,97,Maintenance
+2025-11-20,Michelangelo,24,4998,4888.0,100,83,Maintenance
+2025-11-21,Leonardo,24,5100,5359.0,19,74,Material Shortage
+2025-11-21,Raphael,24,4896,5208.0,140,65,Equipment Fault
+2025-11-21,Donatello,24,5304,5807.0,82,91,Maintenance
+2025-11-21,Michelangelo,24,4998,5227.0,26,65,Maintenance
+2025-11-22,Leonardo,24,5100,5390.0,24,72,Equipment Fault
+2025-11-22,Raphael,24,4896,5312.0,116,83,Changeover
+2025-11-22,Donatello,24,5304,4878.0,91,98,Equipment Fault
+2025-11-22,Michelangelo,24,4998,4945.0,150,70,Quality Issue
+2025-11-23,Leonardo,24,5100,5238.0,72,91,Equipment Fault
+2025-11-23,Raphael,24,4896,5480.0,63,86,Maintenance
+2025-11-23,Donatello,24,5304,4966.0,173,70,Equipment Fault
+2025-11-23,Michelangelo,24,4998,4957.0,168,66,Maintenance
+2025-11-24,Leonardo,24,5100,5458.0,114,85,Changeover
+2025-11-24,Raphael,24,4896,5521.0,20,90,Equipment Fault
+2025-11-24,Donatello,24,5304,4358.0,169,62,Material Shortage
+2025-11-24,Michelangelo,24,4998,4864.0,93,68,Changeover
+2025-11-25,Leonardo,24,5100,5501.0,10,87,Material Shortage
+2025-11-25,Raphael,24,4896,4999.0,23,70,Equipment Fault
+2025-11-25,Donatello,24,5304,4837.0,168,70,Changeover
+2025-11-25,Michelangelo,24,4998,5781.0,66,85,Equipment Fault
+2025-11-26,Leonardo,24,5100,4927.0,160,87,Equipment Fault
+2025-11-26,Raphael,24,4896,5603.0,42,93,Material Shortage
+2025-11-26,Donatello,24,5304,4950.0,100,60,Maintenance
+2025-11-26,Michelangelo,24,4998,5347.0,46,60,Equipment Fault
+2025-11-27,Leonardo,24,5100,5609.0,5,79,Changeover
+2025-11-27,Raphael,24,4896,5287.0,30,87,Material Shortage
+2025-11-27,Donatello,24,5304,5283.0,36,82,Quality Issue
+2025-11-27,Michelangelo,24,4998,5237.0,177,87,Material Shortage
+2025-11-28,Leonardo,24,5100,5320.0,38,74,Material Shortage
+2025-11-28,Raphael,24,4896,5126.0,77,68,Quality Issue
+2025-11-28,Donatello,24,5304,4454.0,159,78,Equipment Fault
+2025-11-28,Michelangelo,24,4998,5148.0,146,77,Maintenance
+2025-11-29,Leonardo,24,5100,5368.0,86,99,Changeover
+2025-11-29,Raphael,24,4896,5253.0,66,72,Maintenance
+2025-11-29,Donatello,24,5304,5156.0,128,86,Quality Issue
+2025-11-29,Michelangelo,24,4998,4789.0,112,78,Maintenance
+2025-11-30,Leonardo,24,5100,5527.0,41,86,Material Shortage
+2025-11-30,Raphael,24,4896,4695.0,119,62,Quality Issue
+2025-11-30,Donatello,24,5304,4915.0,46,65,Maintenance
+2025-11-30,Michelangelo,24,4998,5547.0,65,80,Quality Issue
+2025-12-01,Leonardo,24,5100,5154.0,133,81,Equipment Fault
+2025-12-01,Raphael,24,4896,5169.0,35,91,Maintenance
+2025-12-01,Donatello,24,5304,5810.0,0,93,No Downtime
+2025-12-01,Michelangelo,24,4998,5202.0,23,68,Material Shortage
+2025-12-02,Leonardo,24,5100,5630.0,103,84,Material Shortage
+2025-12-02,Raphael,24,4896,5114.0,88,68,Quality Issue
+2025-12-02,Donatello,24,5304,5067.0,43,80,Quality Issue
+2025-12-02,Michelangelo,24,4998,5465.0,114,67,Changeover
+2025-12-03,Leonardo,24,5100,5363.0,52,72,Changeover
+2025-12-03,Raphael,24,4896,4496.0,162,69,Maintenance
+2025-12-03,Donatello,24,5304,5356.0,81,80,Quality Issue
+2025-12-03,Michelangelo,24,4998,5236.0,128,71,Changeover
+2025-12-04,Leonardo,24,5100,5059.0,114,66,Equipment Fault
+2025-12-04,Raphael,24,4896,5201.0,80,85,Quality Issue
+2025-12-04,Donatello,24,5304,5231.0,116,77,Maintenance
+2025-12-04,Michelangelo,24,4998,4728.0,54,64,Material Shortage
+2025-12-05,Leonardo,24,5100,5084.0,92,69,Material Shortage
+2025-12-05,Raphael,24,4896,5170.0,47,79,Quality Issue
+2025-12-05,Donatello,24,5304,4547.0,148,64,Maintenance
+2025-12-05,Michelangelo,24,4998,5262.0,41,60,Maintenance
+2025-12-06,Leonardo,24,5100,4922.0,132,78,Equipment Fault
+2025-12-06,Raphael,24,4896,4711.0,106,79,Maintenance
+2025-12-06,Donatello,24,5304,5066.0,141,69,Equipment Fault
+2025-12-06,Michelangelo,24,4998,5000.0,135,71,Material Shortage
+2025-12-07,Leonardo,24,5100,5065.0,171,77,Quality Issue
+2025-12-07,Raphael,24,4896,5164.0,46,75,Material Shortage
+2025-12-07,Donatello,24,5304,5219.0,94,70,Quality Issue
+2025-12-07,Michelangelo,24,4998,5228.0,67,77,Quality Issue
+2025-12-08,Leonardo,24,5100,5052.0,174,64,Equipment Fault
+2025-12-08,Raphael,24,4896,4649.0,139,82,Material Shortage
+2025-12-08,Donatello,24,5304,6170.0,1,75,Material Shortage
+2025-12-08,Michelangelo,24,4998,5122.0,52,87,Maintenance
+2025-12-09,Leonardo,24,5100,5075.0,150,64,Quality Issue
+2025-12-09,Raphael,24,4896,5168.0,11,89,Maintenance
+2025-12-09,Donatello,24,5304,5043.0,112,69,Equipment Fault
+2025-12-09,Michelangelo,24,4998,5484.0,111,83,Material Shortage
+2025-12-10,Leonardo,24,5100,5028.0,133,64,Maintenance
+2025-12-10,Raphael,24,4896,4554.0,138,53,Maintenance
+2025-12-10,Donatello,24,5304,4899.0,180,78,Material Shortage
+2025-12-10,Michelangelo,24,4998,5255.0,58,69,Changeover
+2025-12-11,Leonardo,24,5100,5211.0,164,77,Maintenance
+2025-12-11,Raphael,24,4896,4725.0,110,84,Maintenance
+2025-12-11,Donatello,24,5304,5354.0,8,80,Equipment Fault
+2025-12-11,Michelangelo,24,4998,4863.0,175,66,Maintenance
+2025-12-12,Leonardo,24,5100,5725.0,40,91,Material Shortage
+2025-12-12,Raphael,24,4896,5527.0,25,102,Changeover
+2025-12-12,Donatello,24,5304,5504.0,123,75,Maintenance
+2025-12-12,Michelangelo,24,4998,4516.0,74,67,Equipment Fault
+2025-12-13,Leonardo,24,5100,5570.0,58,85,Material Shortage
+2025-12-13,Raphael,24,4896,5603.0,40,99,Changeover
+2025-12-13,Donatello,24,5304,5442.0,16,82,Equipment Fault
+2025-12-13,Michelangelo,24,4998,4879.0,133,75,Material Shortage
+2025-12-14,Leonardo,24,5100,5061.0,162,78,Equipment Fault
+2025-12-14,Raphael,24,4896,4765.0,139,63,Material Shortage
+2025-12-14,Donatello,24,5304,5396.0,61,91,Changeover
+2025-12-14,Michelangelo,24,4998,5031.0,131,61,Changeover
+2025-12-15,Leonardo,24,5100,4810.0,116,77,Changeover
+2025-12-15,Raphael,24,4896,5310.0,122,81,Changeover
+2025-12-15,Donatello,24,5304,4827.0,54,72,Maintenance
+2025-12-15,Michelangelo,24,4998,5088.0,153,76,Quality Issue
+2025-12-16,Leonardo,24,5100,5096.0,112,58,Maintenance
+2025-12-16,Raphael,24,4896,5217.0,99,78,Maintenance
+2025-12-16,Donatello,24,5304,4902.0,169,64,Changeover
+2025-12-16,Michelangelo,24,4998,5341.0,60,103,Maintenance
+2025-12-17,Leonardo,24,5100,5293.0,128,76,Equipment Fault
+2025-12-17,Raphael,24,4896,5112.0,18,87,Changeover
+2025-12-17,Donatello,24,5304,5238.0,119,76,Changeover
+2025-12-17,Michelangelo,24,4998,5213.0,92,79,Material Shortage
+2025-12-18,Leonardo,24,5100,5180.0,109,78,Equipment Fault
+2025-12-18,Raphael,24,4896,5037.0,115,80,Changeover
+2025-12-18,Donatello,24,5304,5484.0,79,86,Equipment Fault
+2025-12-18,Michelangelo,24,4998,5549.0,31,97,Material Shortage
+2025-12-19,Leonardo,24,5100,5528.0,70,95,Material Shortage
+2025-12-19,Raphael,24,4896,5421.0,47,94,Changeover
+2025-12-19,Donatello,24,5304,4157.0,126,74,Quality Issue
+2025-12-19,Michelangelo,24,4998,4841.0,140,83,Equipment Fault
+2025-12-20,Leonardo,24,5100,5071.0,127,77,Equipment Fault
+2025-12-20,Raphael,24,4896,5246.0,25,73,Material Shortage
+2025-12-20,Donatello,24,5304,5241.0,138,73,Quality Issue
+2025-12-20,Michelangelo,24,4998,5467.0,24,81,Equipment Fault
+2025-12-21,Leonardo,24,5100,5168.0,116,57,Material Shortage
+2025-12-21,Raphael,24,4896,4646.0,144,59,Material Shortage
+2025-12-21,Donatello,24,5304,4702.0,148,64,Maintenance
+2025-12-21,Michelangelo,24,4998,5620.0,54,53,Changeover
+2025-12-22,Leonardo,24,5100,5342.0,20,85,Maintenance
+2025-12-22,Raphael,24,4896,4583.0,179,59,Material Shortage
+2025-12-22,Donatello,24,5304,4982.0,102,67,Quality Issue
+2025-12-22,Michelangelo,24,4998,5156.0,71,74,Maintenance
+2025-12-23,Leonardo,24,5100,5299.0,30,80,Equipment Fault
+2025-12-23,Raphael,24,4896,5413.0,10,88,Quality Issue
+2025-12-23,Donatello,24,5304,4986.0,150,66,Maintenance
+2025-12-23,Michelangelo,24,4998,5131.0,8,74,Changeover
+2025-12-24,Leonardo,24,5100,5122.0,178,83,Changeover
+2025-12-24,Raphael,24,4896,4692.0,90,79,Material Shortage
+2025-12-24,Donatello,24,5304,5179.0,70,72,Equipment Fault
+2025-12-24,Michelangelo,24,4998,5104.0,8,71,Quality Issue
+2025-12-25,Leonardo,24,5100,5172.0,164,88,Changeover
+2025-12-25,Raphael,24,4896,5207.0,90,88,Material Shortage
+2025-12-25,Donatello,24,5304,5476.0,73,95,Quality Issue
+2025-12-25,Michelangelo,24,4998,4883.0,68,88,Changeover
+2025-12-26,Leonardo,24,5100,4994.0,177,85,Changeover
+2025-12-26,Raphael,24,4896,4805.0,103,75,Equipment Fault
+2025-12-26,Donatello,24,5304,5315.0,26,93,Changeover
+2025-12-26,Michelangelo,24,4998,5816.0,90,78,Maintenance
+2025-12-27,Leonardo,24,5100,5611.0,97,76,Equipment Fault
+2025-12-27,Raphael,24,4896,5556.0,21,99,Maintenance
+2025-12-27,Donatello,24,5304,5123.0,93,61,Equipment Fault
+2025-12-27,Michelangelo,24,4998,5291.0,161,82,Equipment Fault
+2025-12-28,Leonardo,24,5100,5234.0,102,82,Changeover
+2025-12-28,Raphael,24,4896,5153.0,167,77,Material Shortage
+2025-12-28,Donatello,24,5304,5226.0,73,65,Maintenance
+2025-12-28,Michelangelo,24,4998,5248.0,82,77,Equipment Fault
+2025-12-29,Leonardo,24,5100,5158.0,78,83,Changeover
+2025-12-29,Raphael,24,4896,5111.0,90,72,Changeover
+2025-12-29,Donatello,24,5304,5347.0,42,76,Material Shortage
+2025-12-29,Michelangelo,24,4998,4894.0,146,80,Equipment Fault
+2025-12-30,Leonardo,24,5100,4717.0,172,72,Equipment Fault
+2025-12-30,Raphael,24,4896,4697.0,157,68,Equipment Fault
+2025-12-30,Donatello,24,5304,5356.0,18,75,Equipment Fault
+2025-12-30,Michelangelo,24,4998,4678.0,146,83,Quality Issue
+2025-12-31,Leonardo,24,5100,5748.0,31,87,Maintenance
+2025-12-31,Raphael,24,4896,5456.0,5,92,Changeover
+2025-12-31,Donatello,24,5304,5115.0,153,76,Quality Issue
+2025-12-31,Michelangelo,24,4998,6133.0,63,102,Quality Issue
