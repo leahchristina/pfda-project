@@ -1,0 +1,18 @@
+{
+    "Leonardo": {
+        "Hourly_Capacity": 250,
+        "Efficiency": 0.95
+    },
+    "Raphael": {
+        "Hourly_Capacity": 240,
+        "Efficiency": 0.92
+    },
+    "Donatello": {
+        "Hourly_Capacity": 260,
+        "Efficiency": 0.88
+    },
+    "Michelangelo": {
+        "Hourly_Capacity": 245,
+        "Efficiency": 0.94
+    }
+}
